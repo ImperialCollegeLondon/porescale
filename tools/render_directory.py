@@ -57,7 +57,7 @@ def license_label(p):
         return ""
     terms = link(license_info["url"], license_info["label"], license_info.get("note",""))
     if license_info.get("noticeUrl"):
-        terms += " · " + link(license_info["noticeUrl"], "Module notice", license_info.get("note",""))
+        terms += " · " + link(license_info["noticeUrl"], license_info.get("noticeLabel", "Module notice"), license_info.get("note",""))
     return f'<span class="metric">{icon("law")}{terms}</span>'
 
 
@@ -116,12 +116,19 @@ def resources(p):
             f'<div class="resource-links">{" · ".join(references)}</div></details>')
 
 
+def project_links(p):
+    references = [link(item["url"], item["label"]) for item in p.get("links", [])]
+    if not references:
+        return ""
+    return f'<div class="resource-links">{" · ".join(references)}</div>'
+
+
 def pin(p, mode):
     method = f'<strong class="method-label">{escape(p["method"])}</strong><br>' if mode == "common" else ""
     return (f'<article class="pin" data-name="{escape(p["name"])}">'
             f'<div class="pin-title">{icon("repo")}{heading(p)}</div>'
             f'<p>{method}<span class="project-description">{escape(p["description"])}</span></p>'
-            f'{metadata(p, mode)}{resources(p) if mode == "common" else ""}</article>')
+            f'{metadata(p, mode)}{resources(p) if mode == "common" else project_links(p)}</article>')
 
 
 def activity_chart(p):
@@ -141,7 +148,8 @@ def row(p, category_aliases):
     pending = p.get("status") == "pending"
     stats = p.get("stats", {})
     search = [p["name"], p["slug"], p["description"], p["category"], p.get("method",""),
-              *category_aliases, *p.get("searchAliases", [])]
+              p.get("credit", ""), *category_aliases, *p.get("searchAliases", []),
+              *(item["label"] for item in p.get("links", []))]
     data = {"name": p["name"], "slug": p["slug"], "language": p.get("language",""),
             "category": p["category"], "search": " ".join(filter(None,search))}
     for key in ("stars","forks","pushed","type"):
@@ -152,6 +160,7 @@ def row(p, category_aliases):
     body = f'{heading(p)}<p class="project-description">{escape(p["description"])}</p>'
     if not pending:
         body += metadata(p, "row")
+    body += project_links(p)
     return (f'<article class="repo-row" {attrs}><div class="info">{body}</div>'
             f'{"" if pending else activity_chart(p)}</article>')
 
@@ -182,7 +191,7 @@ def html_regions(data):
         "pending-list": "\n".join(row(p,aliases[p["category"]]) for p in pending),
         "research-options": "".join(tasks),
         "language-options": option("all","All languages") + "".join(option(lang,lang) for lang in languages),
-        "count": (f"{len(public)} public repositories · {len(pending)} "
+        "count": (f"{len(public)} projects with public repositories · {len(pending)} "
                   f"{'project' if len(pending)==1 else 'projects'} awaiting release"),
     }
 
@@ -210,6 +219,8 @@ def md_regions(data):
                 text = f'- **[{p["name"]}]({href(p)})** — {text}'
             if figure:
                 text += f' [{figure["label"]}]({figure["url"]})'
+            if p.get("links"):
+                text += " " + " · ".join(f'[{item["label"]}]({item["url"]})' for item in p["links"])
             lines.append(text)
         lines.append("")
     return {"task-navigation":" · ".join(navigation), "project-catalog":"\n".join(lines).rstrip()}
