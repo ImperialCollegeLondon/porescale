@@ -1,32 +1,38 @@
-<!-- Scientific gallery: crops of this repository's original project figures. Each tile links directly to its software. -->
-
-<p align="center">
-<a href="https://github.com/ImperialCollegeLondon/pnextract"><img src="readme_resources/gallery/pnextract-micro-ct-sample.png" width="13.875%" alt="pnextract — Micro-CT sample"></a><a href="https://github.com/ImperialCollegeLondon/porefoam"><img src="readme_resources/gallery/porefoam-berea-two-phase-distribution.png" width="17.780%" alt="Porefoam2f — Berea two-phase distribution"></a><a href="https://github.com/ImperialCollegeLondon/PoreCurvature"><img src="readme_resources/gallery/porecurvature-interfacial-curvature-surface.png" width="12.614%" alt="PoreCurvature — Interfacial curvature surface"></a><a href="https://github.com/ImperialCollegeLondon/Pore-Network-Modeling-of-Polymer-Flows"><img src="readme_resources/gallery/pore-network-modeling-of-polymer-flows-polymer-flow-network-model.png" width="14.296%" alt="Pore-Network-Modeling-of-Polymer-Flows — Polymer-flow network model"></a><a href="https://github.com/ImperialCollegeLondon/poreFoam-singlePhase"><img src="readme_resources/gallery/porefoam-singlephase-single-phase-pathways.png" width="13.515%" alt="Porefoam1f — Single-phase pathways"></a><a href="https://github.com/ImperialCollegeLondon/DDIM"><img src="readme_resources/gallery/ddim-two-generated-multiphase-samples.png" width="27.871%" alt="DDIM — Two generated multiphase samples"></a><br>
-<a href="https://github.com/ImperialCollegeLondon/OstRipening"><img src="readme_resources/gallery/ostripening-pore-network-for-ostwald-ripening.png" width="22.885%" alt="OstRipening — Pore network for Ostwald ripening"></a><a href="https://github.com/ImperialCollegeLondon/ContactAngle"><img src="readme_resources/gallery/contactangle-pore-scale-contact-angle-geometry.png" width="12.734%" alt="ContactAngle — Pore-scale contact angle geometry"></a><a href="https://github.com/ImperialCollegeLondon/pnflow"><img src="readme_resources/gallery/pnflow-network-flow-simulation.png" width="15.017%" alt="pnflow — Network-flow simulation"></a><a href="https://github.com/ImperialCollegeLondon/PoreCurvature"><img src="readme_resources/gallery/porecurvature-phase-surface-and-fluid-interfaces.png" width="18.320%" alt="PoreCurvature — Phase surface and fluid interfaces"></a><a href="https://github.com/ImperialCollegeLondon/ReactiveTransportAnalyser"><img src="readme_resources/gallery/reactivetransportanalyser-reacting-pore-structure-and-image-slice.png" width="16.819%" alt="ReactiveTransportAnalyser — Reacting pore structure and image slice"></a><a href="https://github.com/ImperialCollegeLondon/poreFoam-singlePhase"><img src="readme_resources/gallery/porefoam-singlephase-resolved-rock-structure.png" width="14.176%" alt="Porefoam1f — Resolved rock structure"></a><br>
-<a href="https://github.com/ImperialCollegeLondon/poreOccupancyAnalysis"><img src="readme_resources/gallery/poreoccupancyanalysis-two-pore-occupancy-volumes.png" width="9.731%" alt="PoreXtractor — Two pore occupancy volumes"></a><a href="https://github.com/ImperialCollegeLondon/GGIECN"><img src="readme_resources/gallery/ggiecn-micro-ct-image-for-three-phase-segmentation.png" width="9.671%" alt="GGIECN — Micro-CT image for three-phase segmentation"></a><a href="https://github.com/ImperialCollegeLondon/poreFoam-singlePhase"><img src="readme_resources/gallery/porefoam-singlephase-single-phase-simulation-volume.png" width="14.716%" alt="Porefoam1f — Single-phase simulation volume"></a><a href="https://github.com/ImperialCollegeLondon/pnextract"><img src="readme_resources/gallery/pnextract-extracted-pore-network-with-detail-inset.png" width="18.681%" alt="pnextract — Extracted pore network with detail inset"></a><a href="https://github.com/ImperialCollegeLondon/porefoam"><img src="readme_resources/gallery/porefoam-lv60a-two-phase-distribution.png" width="17.359%" alt="Porefoam2f — LV60A two-phase distribution"></a><a href="https://github.com/ImperialCollegeLondon/DDIM"><img src="readme_resources/gallery/ddim-fluid-phase-1-from-the-ddim-project-illustration.png" width="13.935%" alt="DDIM — Fluid phase 1 from the DDIM project illustration"></a><a href="https://github.com/ImperialCollegeLondon/SAMamba-3D"><img src="readme_resources/gallery/samamba-3d-final-multiphase-image-segmentation.png" width="15.857%" alt="SAMamba-3D — Final multiphase image segmentation"></a>
-</p>
-
 # Pore-Scale Modelling and Imaging
-
-The [Pore-Scale Modelling and Imaging Group at Imperial College London](https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/) develops software to study how fluids move through porous materials. Three-dimensional X-ray images reveal the geometry of individual pores and which fluids occupy them. The group's tools connect those observations with models of flow through rock.
-
-**[Team website](https://imperialcollegelondon.github.io/porescale/)** · **[Find software by research task](#software-by-research-task)** · **[Clone, build and test](#clone-build-and-test)**
 
 <a name="built-in-the-open"></a>
 
-This directory brings together software developed under the supervision of [Professor Martin Blunt](https://www.imperial.ac.uk/people/m.blunt) and [Dr Branko Bijeljic](https://www.imperial.ac.uk/people/b.bijeljic).
+At [Imperial College London](https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/), we use three-dimensional X-ray images and flow models to study how fluids move through the pores in rock. This collection brings together software developed under the supervision of [Professor Martin Blunt](https://www.imperial.ac.uk/people/m.blunt) and [Dr Branko Bijeljic](https://www.imperial.ac.uk/people/b.bijeljic).
 
-<a name="built-to-extend"></a>
+<table>
+  <thead>
+    <tr>
+      <th width="33%"><a href="#simulation">Simulation</a></th>
+      <th width="33%"><a href="#ai">AI</a></th>
+      <th width="33%"><a href="#experimental-data-analysis">Experimental data analysis</a></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/ImperialCollegeLondon/pnflow"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/pnflow.png"><img src="docs/assets/demos/pnflow.gif" width="320" alt="pnflow simulation of fluid displacement in a pore network"></picture></a></td>
+      <td><a href="https://github.com/ImperialCollegeLondon/GGIECN"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/ggiecn.png"><img src="docs/assets/demos/ggiecn.gif" width="320" alt="Panels from the GGIECN figure showing a micro-CT image and its segmentation"></picture></a></td>
+      <td><a href="https://github.com/ImperialCollegeLondon/pnextract"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/pnextract.png"><img src="docs/assets/demos/pnextract.gif" width="320" alt="Panels from the pnextract figure showing a micro-CT sample and the extracted pore network"></picture></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/ImperialCollegeLondon/pnflow"><strong>pnflow</strong></a><br>Track water saturation as fluid moves through a pore network.</td>
+      <td><a href="https://github.com/ImperialCollegeLondon/GGIECN"><strong>GGIECN</strong></a><br>Segment oil, brine and rock in a micro-CT slice.</td>
+      <td><a href="https://github.com/ImperialCollegeLondon/pnextract"><strong>pnextract</strong></a><br>Extract pores and throats from a segmented rock image.</td>
+    </tr>
+  </tbody>
+</table>
 
-Starting with a segmented micro-CT image? Use [pnextract](https://github.com/ImperialCollegeLondon/pnextract) to extract its pores and throats, then pass the network to [pnflow](https://github.com/ImperialCollegeLondon/pnflow) to simulate fluid flow.
+[Team website](https://imperialcollegelondon.github.io/porescale/) · [Clone, build and test](#clone-build-and-test)
 
 ## Software by research task
 
-[Simulation](#simulation) · [AI](#ai) · [Experimental data analysis](#experimental-data-analysis)
-
 <a name="featured-projects"></a>
 
-[Browse the project directory](https://imperialcollegelondon.github.io/porescale/projects.html) for featured projects, search and filters. [Download an offline copy](docs/projects.html?raw=1).
+[Search the project directory](https://imperialcollegelondon.github.io/porescale/projects.html) by research task, language or repository name. [Download an offline copy](docs/projects.html?raw=1).
 
 ### Simulation
 
@@ -62,6 +68,10 @@ Starting with a segmented micro-CT image? Use [pnextract](https://github.com/Imp
 
 <details>
 <summary>Why pore-scale modelling?</summary>
+
+<a name="built-to-extend"></a>
+
+Starting with a segmented micro-CT image? Use [pnextract](https://github.com/ImperialCollegeLondon/pnextract) to extract its pores and throats, then pass the network to [pnflow](https://github.com/ImperialCollegeLondon/pnflow) to simulate fluid flow.
 
 Flow in porous media is ubiquitous in natural and manufactured settings, from rainfall falling on soil and transpiration in plants, to filling a baby’s nappy and fluid exchange in electrochemical devices, such as electrolysers and fuel cells. Underground, most of the world’s fresh water is held in porous rock and soil, while deeper formations may contain oil and gas; otherwise the pore space is filled with salty water which can be displaced to store carbon dioxide or hydrogen.
 
