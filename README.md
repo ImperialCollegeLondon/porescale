@@ -28,7 +28,7 @@ The individual project repositories document their methods and references. For q
 
 ## Featured projects
 
-**[Download the searchable project directory (HTML)](docs/projects.html?raw=1)** and open it in your browser to filter repositories by type or language and sort the results.
+**[Open the interactive project directory](https://imperialcollegelondon.github.io/porescale/projects.html)** to search all 20 projects, filter by type or language, or sort the results. [Download an offline copy](docs/projects.html?raw=1).
 
 <p>
 <a href="https://github.com/ImperialCollegeLondon/pnflow"><picture><source media="(prefers-color-scheme: dark)" srcset="readme_resources/featured/pnflow-dark.svg"><img src="readme_resources/featured/pnflow-light.svg" width="398" alt="pnflow: Network flow simulation"></picture></a> <a href="https://github.com/ImperialCollegeLondon/porefoam"><picture><source media="(prefers-color-scheme: dark)" srcset="readme_resources/featured/porefoam-dark.svg"><img src="readme_resources/featured/porefoam-light.svg" width="398" alt="Porefoam2f: Direct simulation of two-phase flow"></picture></a>
