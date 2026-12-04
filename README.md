@@ -10,7 +10,7 @@
 
 The [Pore-Scale Modelling and Imaging Group at Imperial College London](https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/) develops software to study how fluids move through porous materials. Three-dimensional X-ray images reveal the geometry of individual pores and which fluids occupy them. The group's tools connect those observations with models of flow through rock.
 
-Use the [simulation codes](#simulation) to calculate flow on a pore network or directly in a 3D image. The [AI tools](#ai) segment or generate pore-scale images. For a laboratory dataset, the [experimental analysis tools](#experimental-data-analysis) extract networks, measure contact angles and quantify fluid occupancy.
+**[Find software by research task](#software-by-research-task)** · **[Clone, build and test](#clone-build-and-test)**
 
 ### Built in the open
 
@@ -18,37 +18,21 @@ This directory brings together software developed under the supervision of [Prof
 
 ### Built to extend
 
-The network files written by [pnextract](https://github.com/ImperialCollegeLondon/pnextract) can be passed to [pnflow](https://github.com/ImperialCollegeLondon/pnflow) to simulate fluid flow. To work with several modules, use the [developer guide](#pore-scale-modules-for-code-developers) to select the relevant Git submodules, then follow the [build and test instructions](#build-and-test).
+The network files written by [pnextract](https://github.com/ImperialCollegeLondon/pnextract) can be passed to [pnflow](https://github.com/ImperialCollegeLondon/pnflow) to simulate fluid flow. To work with several modules, use the [developer guide](#clone-build-and-test) to select the relevant Git submodules, then follow the [build and test instructions](#build-and-test).
 
-## Research support
+### Research support
 
 *Looking for the right tool for your experiment, or the paper to cite for a method?*
 
 The individual project repositories document their methods and references. For questions about this software directory, contact [Linqi Zhu](mailto:linqi.zhu@imperial.ac.uk) or visit the [Imperial research group](https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/).
 
-## Featured projects
-
-**[Open the interactive project directory](https://imperialcollegelondon.github.io/porescale/projects.html)** to search all 20 projects, filter by type or language, or sort the results. [Download an offline copy](docs/projects.html?raw=1).
-
-<p>
-<a href="https://github.com/ImperialCollegeLondon/pnflow"><picture><source media="(prefers-color-scheme: dark)" srcset="readme_resources/featured/pnflow-dark.svg"><img src="readme_resources/featured/pnflow-light.svg" width="398" alt="pnflow: Network flow simulation"></picture></a> <a href="https://github.com/ImperialCollegeLondon/porefoam"><picture><source media="(prefers-color-scheme: dark)" srcset="readme_resources/featured/porefoam-dark.svg"><img src="readme_resources/featured/porefoam-light.svg" width="398" alt="Porefoam2f: Direct simulation of two-phase flow"></picture></a>
-</p>
-
-<p>
-<a href="https://github.com/ImperialCollegeLondon/GGIECN"><picture><source media="(prefers-color-scheme: dark)" srcset="readme_resources/featured/GGIECN-dark.svg"><img src="readme_resources/featured/GGIECN-light.svg" width="398" alt="GGIECN: Neural network for image segmentation"></picture></a> <a href="https://github.com/ImperialCollegeLondon/DDIM"><picture><source media="(prefers-color-scheme: dark)" srcset="readme_resources/featured/DDIM-dark.svg"><img src="readme_resources/featured/DDIM-light.svg" width="398" alt="DDIM: Diffusion model for multiphase images"></picture></a>
-</p>
-
-<p>
-<a href="https://github.com/ImperialCollegeLondon/pnextract"><picture><source media="(prefers-color-scheme: dark)" srcset="readme_resources/featured/pnextract-dark.svg"><img src="readme_resources/featured/pnextract-light.svg" width="398" alt="pnextract: Pore network extraction from micro-CT"></picture></a> <a href="https://github.com/ImperialCollegeLondon/poreOccupancyAnalysis"><picture><source media="(prefers-color-scheme: dark)" srcset="readme_resources/featured/poreOccupancyAnalysis-dark.svg"><img src="readme_resources/featured/poreOccupancyAnalysis-light.svg" width="398" alt="PoreXtractor: Fluid occupancy in pores and throats"></picture></a>
-</p>
-
 ## Software by research task
 
-| Research task | Code repositories |
-| :--- | :--- |
-| **[Simulation](#simulation)**<br>8 projects | Predict flow and displacement from individual pores to reservoirs.<br>[pnflow](https://github.com/ImperialCollegeLondon/pnflow) · [Porefoam1f](https://github.com/ImperialCollegeLondon/poreFoam-singlePhase) · [Porefoam2f](https://github.com/ImperialCollegeLondon/porefoam) · [OstRipening](https://github.com/ImperialCollegeLondon/OstRipening)<br>[Polymer network flow](https://github.com/ImperialCollegeLondon/Pore-Network-Modeling-of-Polymer-Flows) · [FFTHM](https://github.com/ImperialCollegeLondon/FFTHM) · [Analytical 1D flow](https://github.com/ImperialCollegeLondon/Analytical-1D-solutions-for-three-phase-flow) · [CO₂ flow](https://github.com/ImperialCollegeLondon/three-phase-flow-co2) |
-| **[AI](#ai)**<br>4 projects | Segment 3D images with trained models or generate new pore structures.<br>[GGIECN](https://github.com/ImperialCollegeLondon/GGIECN) · [SAMamba-3D](https://github.com/ImperialCollegeLondon/SAMamba-3D) · [IPWGAN](https://github.com/ImperialCollegeLondon/IPWGAN) · [DDIM](https://github.com/ImperialCollegeLondon/DDIM) |
-| **[Experimental data analysis](#experimental-data-analysis)**<br>8 projects | Extract networks and measure fluid occupancy, wettability and flow properties.<br>[pnextract](https://github.com/ImperialCollegeLondon/pnextract) · [PoreXtractor](https://github.com/ImperialCollegeLondon/poreOccupancyAnalysis) · [ContactAngle](https://github.com/ImperialCollegeLondon/ContactAngle) · [PoreCurvature](https://github.com/ImperialCollegeLondon/PoreCurvature)<br>[Reactive transport](https://github.com/ImperialCollegeLondon/ReactiveTransportAnalyser) · [relPermCorrection](https://github.com/ImperialCollegeLondon/relPermCorrection) · [TangentPcFit](https://github.com/ImperialCollegeLondon/TangentPcFit) · [APSIA](https://github.com/ImperialCollegeLondon/APSIA) (release pending) |
+[Simulation](#simulation) · [AI](#ai) · [Experimental data analysis](#experimental-data-analysis)
+
+<a name="featured-projects"></a>
+
+[Browse the project directory](https://imperialcollegelondon.github.io/porescale/projects.html) for featured projects, search and filters. [Download an offline copy](docs/projects.html?raw=1).
 
 ### Simulation
 
@@ -91,7 +75,9 @@ This challenge is met through pore-scale modelling.
 
 ---
 
-## Pore-scale modules for code developers
+<a name="pore-scale-modules-for-code-developers"></a>
+
+## Clone, build and test
 
 This repository serves as developer guide for integrating different git 
 codes/submodules linked here and contains no code of its own. 
