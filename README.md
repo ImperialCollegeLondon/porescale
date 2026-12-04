@@ -1,5 +1,5 @@
 <table>
-  <thead><tr><th scope="col" width="33%">Experiments</th><th scope="col" width="33%">Simulation</th><th scope="col" width="33%">AI</th></tr></thead>
+  <thead><tr><th scope="col" width="33%">Experiments</th><th scope="col" width="33%">Simulation</th><th scope="col" width="33%">Artificial Intelligence</th></tr></thead>
   <tbody><tr>
     <td><a href="https://github.com/ImperialCollegeLondon/pnextract"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/pnextract.png"><img src="docs/assets/demos/pnextract.gif" width="320" alt="Segmented rock and the pore network extracted by pnextract"></picture></a></td>
     <td><a href="https://github.com/ImperialCollegeLondon/pnflow"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/pnflow.png"><img src="docs/assets/demos/pnflow.gif" width="320" alt="Water saturation in a pnflow simulation of a pore network"></picture></a></td>
