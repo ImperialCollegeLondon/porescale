@@ -89,6 +89,250 @@
       "languageSource": "https://github.com/ImperialCollegeLondon/PoreDNS/blob/b35e2170ce9ed17fc9ee67a3f19fe6a3b5bfc50b/src/solver/solver_main.py"
     },
     {
+      "slug": "DigitalRockElasticity",
+      "name": "DigitalRockElasticity",
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2026-11-10T05:28:11Z",
+        "stars": 0,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "c479a78a37e0efc6dc31bd9b98747ec14b652f08",
+      "archived": false,
+      "license": {
+        "label": "Repository license unconfirmed",
+        "scope": "not-verified",
+        "url": "https://github.com/ImperialCollegeLondon/DigitalRockElasticity/tree/c479a78a37e0efc6dc31bd9b98747ec14b652f08"
+      },
+      "category": "Simulation",
+      "description": "Compute effective elastic moduli from segmented 3D micro-CT images using a voxel-based finite-element solver.",
+      "searchAliases": [
+        "Sajjad Foroughi",
+        "FEniCS",
+        "DOLFINx",
+        "bulk modulus",
+        "Young's modulus"
+      ],
+      "links": [
+        {
+          "label": "Example and citation",
+          "url": "https://github.com/ImperialCollegeLondon/DigitalRockElasticity#readme"
+        }
+      ]
+    },
+    {
+      "slug": "percolation_without_trapping",
+      "name": "Percolation without trapping",
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2026-10-15T10:07:48Z",
+        "stars": 0,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "183c0cfdf9efc7d20b682c04045d5d467777c2cf",
+      "archived": false,
+      "license": {
+        "label": "MIT (author README)",
+        "scope": "repository-readme",
+        "url": "https://github.com/ImperialCollegeLondon/percolation_without_trapping/blob/183c0cfdf9efc7d20b682c04045d5d467777c2cf/README.md#L142-L144",
+        "note": "The project README preserves the author's MIT statement. The tree contains no standalone MIT license. pnflowPy is a separate dependency."
+      },
+      "category": "Simulation",
+      "description": "Simulate drainage and imbibition without trapping to estimate equilibrium capillary pressure and relative permeability in a pore network.",
+      "searchAliases": [
+        "Ademola Isaac Adebimpe",
+        "Ostwald ripening",
+        "equilibrium",
+        "PNM"
+      ],
+      "links": [
+        {
+          "label": "Underlying network model",
+          "url": "https://github.com/ImperialCollegeLondon/pnflowPy"
+        }
+      ]
+    },
+    {
+      "slug": "pnflowPy",
+      "name": "pnflowPy",
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2026-10-14T22:11:01Z",
+        "stars": 7,
+        "forks": 2,
+        "issues": 0,
+        "pullRequests": 1,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "f90dd008d14688665d11633e27a9dc6eedf4357f",
+      "archived": false,
+      "license": {
+        "label": "GPL-3.0 file / MIT README",
+        "scope": "repository-license-file",
+        "url": "https://github.com/ImperialCollegeLondon/pnflowPy/blob/f90dd008d14688665d11633e27a9dc6eedf4357f/LICENSE",
+        "noticeUrl": "https://github.com/ImperialCollegeLondon/pnflowPy/blob/f90dd008d14688665d11633e27a9dc6eedf4357f/README.md#L59-L60",
+        "note": "The root LICENSE contains GPL-3.0 while the README states MIT. Ask the maintainers to clarify the terms.",
+        "noticeLabel": "README license statement"
+      },
+      "category": "Simulation",
+      "description": "Model flow in an extracted pore network with an extensible Python implementation of quasi-static drainage and imbibition.",
+      "searchAliases": [
+        "Ademola Isaac Adebimpe",
+        "PNM",
+        "pore network"
+      ]
+    },
+    {
+      "slug": "WettOptPNM",
+      "name": "WettOptPNM",
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2025-10-30T17:28:37Z",
+        "stars": 1,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "0e3929c46e67a1c990712be16f59ccf32c9864ea",
+      "archived": false,
+      "license": {
+        "label": "MIT",
+        "scope": "repository-license-file",
+        "url": "https://github.com/ImperialCollegeLondon/WettOptPNM/blob/0e3929c46e67a1c990712be16f59ccf32c9864ea/LICENSE"
+      },
+      "category": "Simulation",
+      "description": "Optimise wettability pore by pore in a network model by matching experimental flow measurements.",
+      "searchAliases": [
+        "Sajjad Foroughi",
+        "history matching",
+        "wettability optimization"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1007/s11242-025-02156-6"
+        }
+      ]
+    },
+    {
+      "slug": "DepC",
+      "name": "DepC",
+      "language": "C++",
+      "stats": {
+        "type": "source",
+        "pushed": "2025-07-01T13:01:03Z",
+        "stars": 1,
+        "forks": 1,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "fced3ec3c231a43aa8a6d81088f7c16d7c163dbd",
+      "archived": false,
+      "license": {
+        "label": "Repository license unconfirmed",
+        "scope": "not-verified",
+        "url": "https://github.com/ImperialCollegeLondon/DepC/tree/fced3ec3c231a43aa8a6d81088f7c16d7c163dbd"
+      },
+      "languageSource": "https://github.com/ImperialCollegeLondon/DepC/blob/fced3ec3c231a43aa8a6d81088f7c16d7c163dbd/README.md#L3-L4",
+      "category": "Simulation",
+      "description": "Model how trapped CO₂ becomes mobile as pressure falls in a pore network. The repository distributes a Windows executable.",
+      "searchAliases": [
+        "Ramin Moghadasi",
+        "Sajjad Foroughi",
+        "CO2",
+        "pressure depletion",
+        "numSCAL"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1029/2022WR033686"
+        }
+      ]
+    },
+    {
       "slug": "pnflow",
       "name": "pnflow",
       "category": "Simulation",
@@ -302,7 +546,13 @@
         "url": "https://github.com/ImperialCollegeLondon/OstRipening/blob/6263ef0c147e52091cb334391ddf79c7cea620bc/README.md#L59-L60",
         "scope": "repository-readme",
         "note": "The repository README declares the MIT License. No root license file was found in the default-branch tree."
-      }
+      },
+      "links": [
+        {
+          "label": "Time-dependent and equilibrium model collection",
+          "url": "https://github.com/ImperialCollegeLondon/OstRipening-models"
+        }
+      ]
     },
     {
       "slug": "Pore-Network-Modeling-of-Polymer-Flows",
@@ -473,6 +723,267 @@
       }
     },
     {
+      "slug": "PoreTimeNet",
+      "name": "PoreTimeNet",
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2026-11-10T16:27:42Z",
+        "stars": 0,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "dc60f2d4665f373ef5d726b3543500b1da3ec9f7",
+      "archived": false,
+      "license": {
+        "label": "CC BY-NC 4.0 (PoreTimeNet)",
+        "scope": "repository-license-file",
+        "url": "https://github.com/ImperialCollegeLondon/PoreTimeNet/blob/dc60f2d4665f373ef5d726b3543500b1da3ec9f7/LICENSE",
+        "noticeUrl": "https://github.com/ImperialCollegeLondon/PoreTimeNet/blob/dc60f2d4665f373ef5d726b3543500b1da3ec9f7/NOTICE",
+        "note": "PoreTimeNet contributions are licensed under CC BY-NC 4.0. Portions derived from MONAI retain Apache-2.0."
+      },
+      "category": "Artificial Intelligence",
+      "description": "Zhuangzhuang Ma and colleagues use spatial and temporal attention to segment rock, oil and brine across time-resolved 3D micro-CT scans.",
+      "searchAliases": [
+        "Zhuangzhuang Ma",
+        "壮壮",
+        "Rukuan Chai",
+        "4D",
+        "time series",
+        "Swin Transformer"
+      ],
+      "links": [
+        {
+          "label": "Preprint",
+          "url": "https://arxiv.org/abs/2611.17111"
+        }
+      ]
+    },
+    {
+      "slug": "CT-DiffNet",
+      "name": "CT-DiffNet",
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2025-11-06T11:59:19Z",
+        "stars": 1,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "b472afef87df98f278002b5abfc7640047227568",
+      "archived": false,
+      "license": {
+        "label": "Repository license unconfirmed",
+        "scope": "not-verified",
+        "url": "https://github.com/ImperialCollegeLondon/CT-DiffNet/tree/b472afef87df98f278002b5abfc7640047227568"
+      },
+      "category": "Artificial Intelligence",
+      "description": "Denoise dynamic CT scans of porous media using a conditional latent diffusion model trained on paired low- and high-quality images.",
+      "searchAliases": [
+        "Menglu Kang",
+        "Qianqian Ma",
+        "dynamic CT",
+        "denoising"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1016/j.cageo.2026.106202"
+        }
+      ]
+    },
+    {
+      "slug": "DLSR",
+      "name": "DLSR",
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2025-04-28T21:11:09Z",
+        "stars": 0,
+        "forks": 2,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "372797d439405b95f33b7790b41bbc841a0cc102",
+      "archived": false,
+      "license": {
+        "label": "Repository license unconfirmed",
+        "scope": "not-verified",
+        "url": "https://github.com/ImperialCollegeLondon/DLSR/tree/372797d439405b95f33b7790b41bbc841a0cc102"
+      },
+      "languageSource": "https://github.com/ImperialCollegeLondon/DLSR/blob/372797d439405b95f33b7790b41bbc841a0cc102/superResolution.ipynb",
+      "category": "Artificial Intelligence",
+      "description": "Reconstruct higher-resolution 3D images of multiphase pore fluids using two cascaded 2D super-resolution networks.",
+      "searchAliases": [
+        "Zhuangzhuang Ma",
+        "壮壮",
+        "SuperResolution",
+        "DLSR_porescale",
+        "pseudo-3D",
+        "notebook"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1007/s11242-025-02210-3"
+        },
+        {
+          "label": "Notebook mirror with Apache-2.0 license",
+          "url": "https://github.com/ImperialCollegeLondon/DLSR_porescale"
+        }
+      ]
+    },
+    {
+      "slug": "LMsNN_NMR_Inversion",
+      "name": "LMsNN NMR Inversion",
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2025-03-25T12:33:25Z",
+        "stars": 5,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "9451e648456f5a8bb7c789bd99501e2054b9895a",
+      "archived": false,
+      "license": {
+        "label": "Repository license unconfirmed",
+        "scope": "not-verified",
+        "url": "https://github.com/ImperialCollegeLondon/LMsNN_NMR_Inversion/tree/9451e648456f5a8bb7c789bd99501e2054b9895a"
+      },
+      "category": "Artificial Intelligence",
+      "description": "Recover the T₂ relaxation spectrum of porous materials from low-field NMR echoes using a multiscale neural network.",
+      "searchAliases": [
+        "Gang Luo",
+        "T2",
+        "nuclear magnetic resonance",
+        "relaxation inversion"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1007/s11242-025-02164-6"
+        }
+      ]
+    },
+    {
+      "slug": "PorousMediaGan",
+      "name": "PorousMediaGan",
+      "language": "Python",
+      "stats": {
+        "type": "fork",
+        "pushed": "2019-08-02T08:27:08Z",
+        "stars": 1,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "master",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "14775b026b59f04d8bd235cb55a68142c519639e",
+      "archived": false,
+      "license": {
+        "label": "MIT",
+        "scope": "repository-license-file",
+        "url": "https://github.com/ImperialCollegeLondon/PorousMediaGan/blob/14775b026b59f04d8bd235cb55a68142c519639e/LICENSE"
+      },
+      "tag": {
+        "label": "1.0",
+        "url": "https://github.com/ImperialCollegeLondon/PorousMediaGan/tree/1.0"
+      },
+      "languageSource": "https://github.com/ImperialCollegeLondon/PorousMediaGan/blob/14775b026b59f04d8bd235cb55a68142c519639e/code/pytorch/main.py",
+      "category": "Artificial Intelligence",
+      "description": "Generate 3D reconstructions of porous materials with a generative adversarial network trained on segmented images.",
+      "searchAliases": [
+        "Lukas Mosser",
+        "Olivier Dubrule",
+        "GAN",
+        "digital rocks"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1103/PhysRevE.96.043309"
+        }
+      ]
+    },
+    {
       "slug": "GGIECN",
       "name": "GGIECN",
       "category": "Artificial Intelligence",
@@ -515,7 +1026,11 @@
         "label": "MIT",
         "url": "https://github.com/ImperialCollegeLondon/GGIECN/blob/e84197e08ba8083f8584c48892dab89daea743ca/LICENSE",
         "scope": "repository-license-file"
-      }
+      },
+      "searchAliases": [
+        "Zhuangzhuang Ma",
+        "壮壮"
+      ]
     },
     {
       "slug": "SAMamba-3D",
@@ -663,6 +1178,105 @@
         "scope": "not-verified",
         "note": "A repository-wide reuse license was not identified in the default-branch file tree and project README."
       }
+    },
+    {
+      "slug": "geometricContactAngle",
+      "name": "geometricContactAngle",
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2026-08-12T23:23:56Z",
+        "stars": 4,
+        "forks": 2,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "848de6e8317f791df50570ea860ebe68fa7ebaa6",
+      "archived": false,
+      "license": {
+        "label": "MIT",
+        "scope": "repository-license-file",
+        "url": "https://github.com/ImperialCollegeLondon/geometricContactAngle/blob/848de6e8317f791df50570ea860ebe68fa7ebaa6/LICENSE"
+      },
+      "category": "Experimental Data Processing",
+      "description": "Measure local contact angles along three-phase contact lines and interpolate their spatial distribution in segmented 3D images.",
+      "searchAliases": [
+        "Faisal Aljaberi",
+        "wettability",
+        "contact angle"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1038/s41598-026-43688-1"
+        }
+      ]
+    },
+    {
+      "slug": "Supervoxel-segmentation-for-multiphase-X-ray-images",
+      "name": "Supervoxel segmentation",
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2025-01-16T23:20:12Z",
+        "stars": 0,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "d9135f6d5e9ff11585e3c441ae1ef6fab3f0f54f",
+      "archived": false,
+      "license": {
+        "label": "Repository license unconfirmed",
+        "scope": "not-verified",
+        "url": "https://github.com/ImperialCollegeLondon/Supervoxel-segmentation-for-multiphase-X-ray-images/tree/d9135f6d5e9ff11585e3c441ae1ef6fab3f0f54f"
+      },
+      "languageSource": "https://github.com/ImperialCollegeLondon/Supervoxel-segmentation-for-multiphase-X-ray-images/blob/d9135f6d5e9ff11585e3c441ae1ef6fab3f0f54f/supervoxel%20segmentation.ipynb",
+      "category": "Experimental Data Processing",
+      "description": "Segment rock and fluid phases in 3D X-ray images by grouping neighbouring voxels into supervoxels.",
+      "searchAliases": [
+        "Shanlin Ye",
+        "Zhuangzhuang Ma",
+        "壮壮",
+        "segmentation",
+        "notebook"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.46690/ager.2025.04.06"
+        }
+      ]
     },
     {
       "slug": "pnextract",
@@ -896,7 +1510,13 @@
         "label": "MIT",
         "url": "https://github.com/ImperialCollegeLondon/ReactiveTransportAnalyser/blob/c6bdaa5f4adb7bd7511d4b19790dd0e07b91b51e/LICENSE",
         "scope": "repository-license-file"
-      }
+      },
+      "links": [
+        {
+          "label": "Companion repository",
+          "url": "https://github.com/ImperialCollegeLondon/ReactiveTransportAnalyser-porescale"
+        }
+      ]
     },
     {
       "slug": "relPermCorrection",

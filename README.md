@@ -23,7 +23,7 @@ The [Pore-Scale Modelling and Imaging Group at Imperial College London](https://
 
 <a name="built-in-the-open"></a>
 
-This directory brings together software developed under the supervision of [Professor Martin Blunt](https://www.imperial.ac.uk/people/m.blunt) and [Dr Branko Bijeljic](https://www.imperial.ac.uk/people/b.bijeljic).
+This directory brings together software from the Imperial pore-scale group and its collaborators, including projects led by [Professor Martin Blunt](https://www.imperial.ac.uk/people/m.blunt) and [Dr Branko Bijeljic](https://www.imperial.ac.uk/people/b.bijeljic).
 
 <a name="built-to-extend"></a>
 
@@ -44,10 +44,15 @@ This directory brings together software developed under the supervision of [Prof
 ### Simulation
 
 - **[PoreDNS](https://github.com/ImperialCollegeLondon/PoreDNS)** — Linqi Zhu’s GPU solver uses the volume-of-fluid (VOF) method to simulate two-phase flow in pore spaces with CuPy and CUDA.
+- **[DigitalRockElasticity](https://github.com/ImperialCollegeLondon/DigitalRockElasticity)** — Compute effective elastic moduli from segmented 3D micro-CT images using a voxel-based finite-element solver. [Example and citation](https://github.com/ImperialCollegeLondon/DigitalRockElasticity#readme)
+- **[Percolation without trapping](https://github.com/ImperialCollegeLondon/percolation_without_trapping)** — Simulate drainage and imbibition without trapping to estimate equilibrium capillary pressure and relative permeability in a pore network. [Underlying network model](https://github.com/ImperialCollegeLondon/pnflowPy)
+- **[pnflowPy](https://github.com/ImperialCollegeLondon/pnflowPy)** — Model flow in an extracted pore network with an extensible Python implementation of quasi-static drainage and imbibition.
+- **[WettOptPNM](https://github.com/ImperialCollegeLondon/WettOptPNM)** — Optimise wettability pore by pore in a network model by matching experimental flow measurements. [Paper](https://doi.org/10.1007/s11242-025-02156-6)
+- **[DepC](https://github.com/ImperialCollegeLondon/DepC)** — Model how trapped CO₂ becomes mobile as pressure falls in a pore network. The repository distributes a Windows executable. [Paper](https://doi.org/10.1029/2022WR033686)
 - **[pnflow](https://github.com/ImperialCollegeLondon/pnflow)** — Simulate fluid displacement through a network of pores and throats. [Animation](readme_resources/pnflow.gif)
 - **[Porefoam1f](https://github.com/ImperialCollegeLondon/poreFoam-singlePhase)** — Solve single-phase flow directly on a 3D image of the pore space with OpenFOAM. [Figure](readme_resources/Porefoam1f.png)
 - **[Porefoam2f](https://github.com/ImperialCollegeLondon/porefoam)** — Resolve two-phase flow in a 3D pore image using the finite volume method (FVM) in OpenFOAM. [Figure](readme_resources/Porefoam2f.jpg)
-- **[OstRipening](https://github.com/ImperialCollegeLondon/OstRipening)** — Model Ostwald ripening in a pore network. [Animation](readme_resources/OstRipening.gif)
+- **[OstRipening](https://github.com/ImperialCollegeLondon/OstRipening)** — Model Ostwald ripening in a pore network. [Animation](readme_resources/OstRipening.gif) [Time-dependent and equilibrium model collection](https://github.com/ImperialCollegeLondon/OstRipening-models)
 - **[Pore-Network-Modeling-of-Polymer-Flows](https://github.com/ImperialCollegeLondon/Pore-Network-Modeling-of-Polymer-Flows)** — Model non-Newtonian polymer flow in a pore network. [Figure](readme_resources/Polymer.jpg)
 - **[FFTHM](https://github.com/ImperialCollegeLondon/FFTHM)** — Model relative permeability, trapping and hysteresis at reservoir scale with OPM Flow. [Figure](readme_resources/FFTHM.png)
 - **[Analytical-1D-solutions-for-three-phase-flow](https://github.com/ImperialCollegeLondon/Analytical-1D-solutions-for-three-phase-flow)** — Predict gas–oil–water saturation paths with one-dimensional Riemann solutions and compare them with finite-volume simulations. [Figure](https://raw.githubusercontent.com/ImperialCollegeLondon/Analytical-1D-solutions-for-three-phase-flow/main/weakly_water_wet/02_analytical_ternary_path.png)
@@ -57,6 +62,11 @@ This directory brings together software developed under the supervision of [Prof
 
 ### Artificial Intelligence
 
+- **[PoreTimeNet](https://github.com/ImperialCollegeLondon/PoreTimeNet)** — Zhuangzhuang Ma and colleagues use spatial and temporal attention to segment rock, oil and brine across time-resolved 3D micro-CT scans. [Preprint](https://arxiv.org/abs/2611.17111)
+- **[CT-DiffNet](https://github.com/ImperialCollegeLondon/CT-DiffNet)** — Denoise dynamic CT scans of porous media using a conditional latent diffusion model trained on paired low- and high-quality images. [Paper](https://doi.org/10.1016/j.cageo.2026.106202)
+- **[DLSR](https://github.com/ImperialCollegeLondon/DLSR)** — Reconstruct higher-resolution 3D images of multiphase pore fluids using two cascaded 2D super-resolution networks. [Paper](https://doi.org/10.1007/s11242-025-02210-3) · [Notebook mirror with Apache-2.0 license](https://github.com/ImperialCollegeLondon/DLSR_porescale)
+- **[LMsNN NMR Inversion](https://github.com/ImperialCollegeLondon/LMsNN_NMR_Inversion)** — Recover the T₂ relaxation spectrum of porous materials from low-field NMR echoes using a multiscale neural network. [Paper](https://doi.org/10.1007/s11242-025-02164-6)
+- **[PorousMediaGan](https://github.com/ImperialCollegeLondon/PorousMediaGan)** — Generate 3D reconstructions of porous materials with a generative adversarial network trained on segmented images. [Paper](https://doi.org/10.1103/PhysRevE.96.043309)
 - **[GGIECN](https://github.com/ImperialCollegeLondon/GGIECN)** — Segment pore-scale images using a trained neural network and grayscale gradients. [Figure](readme_resources/GGIECN.png)
 - **[SAMamba-3D](https://github.com/ImperialCollegeLondon/SAMamba-3D)** — Segment oil, brine and rock in 3D micro-CT images using SAMamba3D. [Figure](readme_resources/SAMamba-3D.png)
 - **[IPWGAN](https://github.com/ImperialCollegeLondon/IPWGAN)** — Generate heterogeneous pore structures with a Wasserstein generative adversarial network. [Figure](readme_resources/IPWGAN.jpg)
@@ -66,11 +76,13 @@ This directory brings together software developed under the supervision of [Prof
 
 ### Experimental Data Processing
 
+- **[geometricContactAngle](https://github.com/ImperialCollegeLondon/geometricContactAngle)** — Measure local contact angles along three-phase contact lines and interpolate their spatial distribution in segmented 3D images. [Paper](https://doi.org/10.1038/s41598-026-43688-1)
+- **[Supervoxel segmentation](https://github.com/ImperialCollegeLondon/Supervoxel-segmentation-for-multiphase-X-ray-images)** — Segment rock and fluid phases in 3D X-ray images by grouping neighbouring voxels into supervoxels. [Paper](https://doi.org/10.46690/ager.2025.04.06)
 - **[pnextract](https://github.com/ImperialCollegeLondon/pnextract)** — Extract pores, throats and their connections from a segmented micro-CT image. [Figure](readme_resources/pnextract.png)
 - **[PoreXtractor](https://github.com/ImperialCollegeLondon/poreOccupancyAnalysis)** — Measure which fluids occupy the pores and throats in 3D micro-CT images. [Figure](readme_resources/poreXtractor.jpeg)
 - **[ContactAngle](https://github.com/ImperialCollegeLondon/ContactAngle)** — Measure contact angle, interfacial curvature and surface roughness in 3D images. [Figure](readme_resources/ContactAngle.png)
 - **[PoreCurvature](https://github.com/ImperialCollegeLondon/PoreCurvature)** — Estimate fluid–fluid interfacial curvature from a segmented 3D image or an extracted interface mesh. [Figure](readme_resources/PoreCurvature.jpg)
-- **[ReactiveTransportAnalyser](https://github.com/ImperialCollegeLondon/ReactiveTransportAnalyser)** — Align simulated flow fields with time-series images to analyse pore exposure and changes in mineral distribution. [Figure](readme_resources/ReactiveTransportAnalyser.png)
+- **[ReactiveTransportAnalyser](https://github.com/ImperialCollegeLondon/ReactiveTransportAnalyser)** — Align simulated flow fields with time-series images to analyse pore exposure and changes in mineral distribution. [Figure](readme_resources/ReactiveTransportAnalyser.png) [Companion repository](https://github.com/ImperialCollegeLondon/ReactiveTransportAnalyser-porescale)
 - **[relPermCorrection](https://github.com/ImperialCollegeLondon/relPermCorrection)** — Correct steady-state relative permeability measurements for nonuniform saturation along the flow direction. [Figure](readme_resources/relPermCorrection.jpg)
 - **[TangentPcFit](https://github.com/ImperialCollegeLondon/TangentPcFit)** — Fit a capillary pressure model to experimental data across wettability conditions. [Figure](readme_resources/TangentPcFit.png)
 
@@ -194,4 +206,4 @@ To test the compilation run `make test`.
 <a name="contact-and-references"></a>
 <a name="research-support"></a>
 
-For methods and citations, see each project's repository. For directory questions, [use the group's GitHub Issues](https://github.com/ImperialCollegeLondon/porescale/issues) or visit the [research group](https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/).
+Earlier tools and installation notes are available in the [Imperial software archive](https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/software/) and the [earlier integration guide](https://github.com/ImperialCollegeLondon/Pore-scale-modelling). For directory questions, [use the group's GitHub Issues](https://github.com/ImperialCollegeLondon/porescale/issues) or visit the [research group](https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/).
