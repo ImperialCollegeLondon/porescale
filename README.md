@@ -12,19 +12,13 @@ The [Pore-Scale Modelling and Imaging Group at Imperial College London](https://
 
 **[Team website](https://imperialcollegelondon.github.io/porescale/)** · **[Find software by research task](#software-by-research-task)** · **[Clone, build and test](#clone-build-and-test)**
 
-### Built in the open
+<a name="built-in-the-open"></a>
 
-This directory brings together software developed under the supervision of [Professor Martin Blunt](https://www.imperial.ac.uk/people/m.blunt) and [Dr Branko Bijeljic](https://www.imperial.ac.uk/people/b.bijeljic). Each project has its own repository. **New to pore-scale analysis?** If you have a segmented micro-CT image, start with [pnextract](https://github.com/ImperialCollegeLondon/pnextract) to identify its pores and throats.
+This directory brings together software developed under the supervision of [Professor Martin Blunt](https://www.imperial.ac.uk/people/m.blunt) and [Dr Branko Bijeljic](https://www.imperial.ac.uk/people/b.bijeljic).
 
-### Built to extend
+<a name="built-to-extend"></a>
 
-The network files written by [pnextract](https://github.com/ImperialCollegeLondon/pnextract) can be passed to [pnflow](https://github.com/ImperialCollegeLondon/pnflow) to simulate fluid flow. To work with several modules, use the [developer guide](#clone-build-and-test) to select the relevant Git submodules, then follow the [build and test instructions](#build-and-test).
-
-### Research support
-
-*Looking for the right tool for your experiment, or the paper to cite for a method?*
-
-The individual project repositories document their methods and references. For questions about this software directory, contact [Linqi Zhu](mailto:linqi.zhu@imperial.ac.uk) or visit the [Imperial research group](https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/).
+Starting with a segmented micro-CT image? Use [pnextract](https://github.com/ImperialCollegeLondon/pnextract) to extract its pores and throats, then pass the network to [pnflow](https://github.com/ImperialCollegeLondon/pnflow) to simulate fluid flow.
 
 ## Software by research task
 
@@ -61,7 +55,10 @@ The individual project repositories document their methods and references. For q
 - **[ReactiveTransportAnalyser](https://github.com/ImperialCollegeLondon/ReactiveTransportAnalyser)** — Align simulated flow fields with time-series images to analyse pore exposure and changes in mineral distribution. [Figure](readme_resources/ReactiveTransportAnalyser.png)
 - **[relPermCorrection](https://github.com/ImperialCollegeLondon/relPermCorrection)** — Correct steady-state relative permeability measurements for nonuniform saturation along the flow direction. [Figure](readme_resources/relPermCorrection.jpg)
 - **[TangentPcFit](https://github.com/ImperialCollegeLondon/TangentPcFit)** — Fit a capillary pressure model to experimental data across wettability conditions. [Figure](readme_resources/TangentPcFit.png)
-- **[APSIA](https://github.com/ImperialCollegeLondon/APSIA)** — Process pore-scale images and calculate batch measurements in Avizo. Public code release is planned after publication of the associated paper. [Figure](readme_resources/APSIA.svg)
+
+<a name="apsia"></a>
+
+**Awaiting public release.** APSIA processes pore-scale images and calculates batch measurements in Avizo. Public code release is planned after publication of the associated paper. [Figure](readme_resources/APSIA.svg)
 
 <details>
 <summary>Why pore-scale modelling?</summary>
@@ -96,7 +93,9 @@ to Github.
 
  ----------------------------------------------------------------
 
-### See [doc](doc) folder and doc and README files in each modules directory for further details
+<a name="see-doc-folder-and-doc-and-readme-files-in-each-modules-directory-for-further-details"></a>
+
+See the [documentation](doc) and each module's README for module-specific instructions.
 
  ----------------------------------------------------------------
 
@@ -173,9 +172,7 @@ To test the compilation run `make test`.
 
 ----------------------------------------------------------------
 
-### Contact and References ###
+<a name="contact-and-references"></a>
+<a name="research-support"></a>
 
-For contacts and references, please visit the individual modules or explore our research group's [Pore-Scale Modelling page](https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling).
-
-Alternatively, contact **Linqi Zhu**:
-- Email: linqi.zhu@imperial.ac.uk
+For methods and citations, see each project's repository. For directory questions, contact [Linqi Zhu](mailto:linqi.zhu@imperial.ac.uk) or visit the [research group](https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/).
