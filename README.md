@@ -1,38 +1,33 @@
+<table>
+  <thead><tr><th scope="col" width="33%">Experiments</th><th scope="col" width="33%">Simulation</th><th scope="col" width="33%">AI</th></tr></thead>
+  <tbody><tr>
+    <td><a href="https://github.com/ImperialCollegeLondon/pnextract"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/pnextract.png"><img src="docs/assets/demos/pnextract.gif" width="320" alt="Segmented rock and the pore network extracted by pnextract"></picture></a></td>
+    <td><a href="https://github.com/ImperialCollegeLondon/pnflow"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/pnflow.png"><img src="docs/assets/demos/pnflow.gif" width="320" alt="Water saturation in a pnflow simulation of a pore network"></picture></a></td>
+    <td><a href="https://github.com/ImperialCollegeLondon/GGIECN"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/ggiecn.png"><img src="docs/assets/demos/ggiecn.gif" width="320" alt="A micro-CT slice, its gradients and the phases segmented by GGIECN"></picture></a></td>
+  </tr></tbody>
+</table>
+
 # Pore-Scale Modelling and Imaging
+
+The [Pore-Scale Modelling and Imaging Group at Imperial College London](https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/) develops software to study how fluids move through porous materials. Three-dimensional X-ray images reveal the geometry of individual pores and which fluids occupy them. The group's tools connect those observations with models of flow through rock.
+
+**[Team website](https://imperialcollegelondon.github.io/porescale/)** · **[Find software by research task](#software-by-research-task)** · **[Clone, build and test](#clone-build-and-test)**
 
 <a name="built-in-the-open"></a>
 
-At [Imperial College London](https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/), we use three-dimensional X-ray images and flow models to study how fluids move through the pores in rock. This collection brings together software developed under the supervision of [Professor Martin Blunt](https://www.imperial.ac.uk/people/m.blunt) and [Dr Branko Bijeljic](https://www.imperial.ac.uk/people/b.bijeljic).
+This directory brings together software developed under the supervision of [Professor Martin Blunt](https://www.imperial.ac.uk/people/m.blunt) and [Dr Branko Bijeljic](https://www.imperial.ac.uk/people/b.bijeljic).
 
-<table>
-  <thead>
-    <tr>
-      <th width="33%"><a href="#simulation">Simulation</a></th>
-      <th width="33%"><a href="#ai">AI</a></th>
-      <th width="33%"><a href="#experimental-data-analysis">Experimental data analysis</a></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/ImperialCollegeLondon/pnflow"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/pnflow.png"><img src="docs/assets/demos/pnflow.gif" width="320" alt="pnflow simulation of fluid displacement in a pore network"></picture></a></td>
-      <td><a href="https://github.com/ImperialCollegeLondon/GGIECN"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/ggiecn.png"><img src="docs/assets/demos/ggiecn.gif" width="320" alt="Panels from the GGIECN figure showing a micro-CT image and its segmentation"></picture></a></td>
-      <td><a href="https://github.com/ImperialCollegeLondon/pnextract"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/pnextract.png"><img src="docs/assets/demos/pnextract.gif" width="320" alt="Panels from the pnextract figure showing a micro-CT sample and the extracted pore network"></picture></a></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/ImperialCollegeLondon/pnflow"><strong>pnflow</strong></a><br>Track water saturation as fluid moves through a pore network.</td>
-      <td><a href="https://github.com/ImperialCollegeLondon/GGIECN"><strong>GGIECN</strong></a><br>Segment oil, brine and rock in a micro-CT slice.</td>
-      <td><a href="https://github.com/ImperialCollegeLondon/pnextract"><strong>pnextract</strong></a><br>Extract pores and throats from a segmented rock image.</td>
-    </tr>
-  </tbody>
-</table>
+<a name="built-to-extend"></a>
 
-[Team website](https://imperialcollegelondon.github.io/porescale/) · [Clone, build and test](#clone-build-and-test)
+Starting with a segmented micro-CT image? Use [pnextract](https://github.com/ImperialCollegeLondon/pnextract) to extract its pores and throats, then pass the network to [pnflow](https://github.com/ImperialCollegeLondon/pnflow) to simulate fluid flow.
 
 ## Software by research task
 
+[Simulation](#simulation) · [AI](#ai) · [Experimental data analysis](#experimental-data-analysis)
+
 <a name="featured-projects"></a>
 
-[Search the project directory](https://imperialcollegelondon.github.io/porescale/projects.html) by research task, language or repository name. [Download an offline copy](docs/projects.html?raw=1).
+[Browse the project directory](https://imperialcollegelondon.github.io/porescale/projects.html) for featured projects, search and filters. [Download an offline copy](docs/projects.html?raw=1).
 
 ### Simulation
 
@@ -68,10 +63,6 @@ At [Imperial College London](https://www.imperial.ac.uk/earth-science/research/r
 
 <details>
 <summary>Why pore-scale modelling?</summary>
-
-<a name="built-to-extend"></a>
-
-Starting with a segmented micro-CT image? Use [pnextract](https://github.com/ImperialCollegeLondon/pnextract) to extract its pores and throats, then pass the network to [pnflow](https://github.com/ImperialCollegeLondon/pnflow) to simulate fluid flow.
 
 Flow in porous media is ubiquitous in natural and manufactured settings, from rainfall falling on soil and transpiration in plants, to filling a baby’s nappy and fluid exchange in electrochemical devices, such as electrolysers and fuel cells. Underground, most of the world’s fresh water is held in porous rock and soil, while deeper formations may contain oil and gas; otherwise the pore space is filled with salty water which can be displaced to store carbon dioxide or hydrogen.
 

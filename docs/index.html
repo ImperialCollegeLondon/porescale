@@ -36,24 +36,16 @@ footer{border-top:1px solid var(--line);margin-top:24px;padding:14px 0;color:var
 header{background:var(--control);border-bottom:1px solid var(--line)}
 header nav{max-width:1056px;margin:auto;padding:12px 24px;display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px}
 header nav a:first-child{margin-right:auto;color:var(--fg);font-weight:600}
-.intro{margin:21px 0 26px}
-.intro h1{font-size:clamp(1.9rem,3.55vw,2.75rem);letter-spacing:-.045em;line-height:1.13;margin:0 0 10px}
-.intro>p{font-size:1.05rem;line-height:1.5;max-width:75ch;color:var(--muted)}
-.demos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:22px;border:1px solid var(--line);border-radius:7px;overflow:hidden}
-.demo{margin:0;min-width:0;display:flex;flex-direction:column}
-.demo+.demo{border-left:1px solid var(--line)}
-.demo h2{padding:10px 8px;background:var(--control);border-bottom:1px solid var(--line);font-size:1rem;font-weight:600;line-height:1.45;text-align:center}
-.demo h2 a{color:var(--fg)}
-.demo .visual{display:block;background:#fff;line-height:0}
-.visual:focus-visible{outline-offset:-3px}
-.demo img{display:block;width:100%;aspect-ratio:3/2;height:auto;object-fit:contain}
-.demo figcaption{padding:12px 16px 14px;border-top:1px solid var(--line);font-size:.94rem;line-height:1.45}
-.demo figcaption a{display:block;font-weight:650;width:fit-content;margin-bottom:3px}
-.demo figcaption p{color:var(--muted)}
-.demo-controls{display:flex;justify-content:flex-end;margin-top:7px}
-.demo-controls button{border:1px solid var(--line);border-radius:6px;padding:4px 10px;font:inherit;color:var(--fg);background:var(--bg);cursor:pointer}
-.demo-controls button:hover{background:var(--control)}
-@media(max-width:680px){.intro{margin-top:17px}.demos{grid-template-columns:1fr;margin-top:16px}.demo+.demo{border-left:0;border-top:1px solid var(--line)}.intro>p{font-size:1rem}.demo figcaption{padding:10px 14px 12px}}
+.intro{margin:5px 0 24px}.intro h1{margin:16px 0 5px;font-size:clamp(24px,3.2vw,32px);line-height:1.2;letter-spacing:normal}
+.intro>p:not(.gallery){font-size:15px;line-height:1.55;max-width:94ch}
+.gallery{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.gallery figure{margin:0;min-width:0}
+.gallery figure+figure{border-left:1px solid var(--line)}
+.gallery figcaption{text-align:center;background:var(--control);padding:7px 0;border-bottom:1px solid var(--line);font-weight:600}
+.gallery a,.gallery img{display:block}.gallery img{width:100%;height:auto;aspect-ratio:3/2}
+.gallery a:focus-visible{outline-offset:-3px}
+.gallery button{position:absolute;top:3px;right:3px;display:grid;place-items:center;width:27px;height:27px;background:var(--control);color:var(--muted);border:0;border-radius:4px;cursor:pointer}
+.gallery button:hover{background:var(--control-hover);color:var(--fg)}.gallery button svg{width:13px;height:13px;fill:currentColor}
 .pin-group h3{font-size:15px;line-height:1.45;font-weight:600;margin:10px 0 8px}
 .pin-group + .pin-group{margin-top:20px}.pin time{font-weight:600;color:var(--fg)}
 @media(max-width:640px){header nav{padding:10px 16px}header nav a:first-child{flex-basis:100%}}
@@ -83,28 +75,27 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
  -->
 <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><symbol id="i-git-pull-request" viewBox="0 0 16 16"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/></symbol><symbol id="i-issue-opened" viewBox="0 0 16 16"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></symbol><symbol id="i-law" viewBox="0 0 16 16"><path d="M8.75.75V2h.985c.304 0 .603.08.867.231l1.29.736c.038.022.08.033.124.033h2.234a.75.75 0 0 1 0 1.5h-.427l2.111 4.692a.75.75 0 0 1-.154.838l-.53-.53.529.531-.001.002-.002.002-.006.006-.006.005-.01.01-.045.04c-.21.176-.441.327-.686.45C14.556 10.78 13.88 11 13 11a4.498 4.498 0 0 1-2.023-.454 3.544 3.544 0 0 1-.686-.45l-.045-.04-.016-.015-.006-.006-.004-.004v-.001a.75.75 0 0 1-.154-.838L12.178 4.5h-.162c-.305 0-.604-.079-.868-.231l-1.29-.736a.245.245 0 0 0-.124-.033H8.75V13h2.5a.75.75 0 0 1 0 1.5h-6.5a.75.75 0 0 1 0-1.5h2.5V3.5h-.984a.245.245 0 0 0-.124.033l-1.289.737c-.265.15-.564.23-.869.23h-.162l2.112 4.692a.75.75 0 0 1-.154.838l-.53-.53.529.531-.001.002-.002.002-.006.006-.016.015-.045.04c-.21.176-.441.327-.686.45C4.556 10.78 3.88 11 3 11a4.498 4.498 0 0 1-2.023-.454 3.544 3.544 0 0 1-.686-.45l-.045-.04-.016-.015-.006-.006-.004-.004v-.001a.75.75 0 0 1-.154-.838L2.178 4.5H1.75a.75.75 0 0 1 0-1.5h2.234a.249.249 0 0 0 .125-.033l1.288-.737c.265-.15.564-.23.869-.23h.984V.75a.75.75 0 0 1 1.5 0Zm2.945 8.477c.285.135.718.273 1.305.273s1.02-.138 1.305-.273L13 6.327Zm-10 0c.285.135.718.273 1.305.273s1.02-.138 1.305-.273L3 6.327Z"/></symbol><symbol id="i-repo-forked" viewBox="0 0 16 16"><path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/></symbol><symbol id="i-repo" viewBox="0 0 16 16"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></symbol><symbol id="i-search" viewBox="0 0 16 16"><path d="M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1 0-8.997 0A4.499 4.499 0 0 0 11.5 7Z"/></symbol><symbol id="i-star" viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/></symbol><symbol id="i-triangle-down" viewBox="0 0 16 16"><path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"/></symbol></defs></svg>
-<a class="skip" href="#content">Skip to content</a><header><nav aria-label="Main navigation"><a href="https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/">Imperial College London</a><a href="#repositories">Browse software</a><a href="https://github.com/ImperialCollegeLondon/porescale">GitHub repository</a></nav></header>
+<a class="skip" href="#content">Skip to content</a><header><nav aria-label="Main navigation"><a href="https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/">Imperial College London · Pore-Scale Modelling and Imaging</a><a href="#repositories">Browse software</a><a href="https://github.com/ImperialCollegeLondon/porescale">GitHub repository</a></nav></header>
 <main id="content"><div class="intro">
-<h1 id="pore-scale-modelling-and-imaging">Pore-Scale Modelling and Imaging</h1>
-<p id="built-in-the-open">At Imperial College London, we combine X-ray imaging and flow simulations to study which fluids fill the pores in rock and how they move.</p>
-<div class="demos" aria-label="Research software demonstrations">
-  <figure class="demo">
-    <h2><a href="#simulation">Flow simulation</a></h2>
-    <a class="visual" href="https://github.com/ImperialCollegeLondon/pnflow" aria-label="Open the pnflow code repository"><img src="assets/demos/pnflow.png" data-animation="assets/demos/pnflow.gif" width="600" height="400" alt="Water saturation changes across a simulated pore network, on a scale from 0 to 1."></a>
-    <figcaption><a href="https://github.com/ImperialCollegeLondon/pnflow">pnflow</a><p>Track water saturation as fluid moves through a pore network.</p></figcaption>
+<div class="gallery" role="group" aria-label="Research images">
+  <figure>
+    <figcaption>Experiments</figcaption>
+    <a href="https://github.com/ImperialCollegeLondon/pnextract"><img src="assets/demos/pnextract.png" data-animation="assets/demos/pnextract.gif" width="600" height="400" alt="Segmented rock and the pore network extracted by pnextract"></a>
   </figure>
-  <figure class="demo">
-    <h2><a href="#ai">AI segmentation</a></h2>
-    <a class="visual" href="https://github.com/ImperialCollegeLondon/GGIECN" aria-label="Open the GGIECN code repository"><img src="assets/demos/ggiecn.png" data-animation="assets/demos/ggiecn.gif" width="600" height="400" alt="Three views of the same micro-CT slice: grayscale, image gradients and segmented phases."></a>
-    <figcaption><a href="https://github.com/ImperialCollegeLondon/GGIECN">GGIECN</a><p>Segment oil, brine and rock in a micro-CT slice.</p></figcaption>
+  <figure>
+    <figcaption>Simulation</figcaption>
+    <a href="https://github.com/ImperialCollegeLondon/pnflow"><img src="assets/demos/pnflow.png" data-animation="assets/demos/pnflow.gif" width="600" height="400" alt="Water saturation in a pnflow simulation of a pore network"></a>
   </figure>
-  <figure class="demo">
-    <h2><a href="#experimental-data-analysis">Experimental image analysis</a></h2>
-    <a class="visual" href="https://github.com/ImperialCollegeLondon/pnextract" aria-label="Open the pnextract code repository"><img src="assets/demos/pnextract.png" data-animation="assets/demos/pnextract.gif" width="600" height="400" alt="Two panels from the pnextract figure: a segmented rock image and the extracted pore network."></a>
-    <figcaption><a href="https://github.com/ImperialCollegeLondon/pnextract">pnextract</a><p>Extract pores and throats from a segmented rock image.</p></figcaption>
+  <figure>
+    <figcaption>AI</figcaption>
+    <a href="https://github.com/ImperialCollegeLondon/GGIECN"><img src="assets/demos/ggiecn.png" data-animation="assets/demos/ggiecn.gif" width="600" height="400" alt="A micro-CT slice, its gradients and the phases segmented by GGIECN"></a>
   </figure>
+  <button id="gallery-motion" type="button" aria-label="Play animations" title="Play animations" hidden>
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2v12l9-6z"/></svg>
+  </button>
 </div>
-<div class="demo-controls"><button type="button" id="motion-toggle" hidden>Play demos</button></div>
+<h1 id="pore-scale-modelling-and-imaging">Pore-Scale Modelling and Imaging</h1>
+<p id="built-in-the-open">The <a href="https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/">Pore-Scale Modelling and Imaging Group at Imperial College London</a> develops software to study how fluids move through porous materials. This directory brings together projects supervised by <a href="https://www.imperial.ac.uk/people/m.blunt">Martin Blunt</a> and <a href="https://www.imperial.ac.uk/people/b.bijeljic">Branko Bijeljic</a>.</p>
 </div>
 <section id="featured" aria-labelledby="pins-heading">
 <h2 id="pins-heading" class="section-title"><span id="featured-projects">Pinned</span></h2>
@@ -153,29 +144,12 @@ SOFTWARE.
 <aside class="pending-group" id="pending-group" aria-labelledby="pending-title">
 <p class="pending-title" id="pending-title"><strong>Awaiting public release</strong></p>
 <div class="list" id="pending-list"><article class="repo-row" data-name="APSIA" data-slug="APSIA" data-language="" data-stars="" data-forks="" data-pushed="" data-status="pending" data-category="Experimental data analysis" data-search="APSIA APSIA Process pore-scale images and calculate measurements in Avizo. Public release is pending publication. Experimental data analysis"><div class="info"><div class="title-line"><a class="name" href="https://github.com/ImperialCollegeLondon/porescale#apsia">APSIA</a><span class="badge">Release pending</span></div><p>Process pore-scale images and calculate measurements in Avizo. Public release is pending publication.</p></div></article></div></aside>
-<footer id="contact-and-references"><p>The <a href="https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/">Pore-Scale Modelling and Imaging Group</a> brings together projects supervised by <a href="https://www.imperial.ac.uk/people/m.blunt">Martin Blunt</a> and <a href="https://www.imperial.ac.uk/people/b.bijeljic">Branko Bijeljic</a>.</p><p id="built-to-extend">Starting with a segmented micro-CT scan? Extract its pore network with <a href="https://github.com/ImperialCollegeLondon/pnextract">pnextract</a>, then pass the network to <a href="https://github.com/ImperialCollegeLondon/pnflow">pnflow</a> to simulate flow.</p>
+<footer id="contact-and-references"><p id="built-to-extend">Starting with a segmented micro-CT scan? Extract its pore network with <a href="https://github.com/ImperialCollegeLondon/pnextract">pnextract</a>, then pass the network to <a href="https://github.com/ImperialCollegeLondon/pnflow">pnflow</a> to simulate flow.</p>
 <p><a id="clone-build-and-test" href="https://github.com/ImperialCollegeLondon/porescale#clone-build-and-test">Clone, build and test the modules</a> · <a id="research-support" href="mailto:linqi.zhu@imperial.ac.uk">Contact Linqi Zhu</a></p><p><a href="https://github.com/ImperialCollegeLondon/porescale">ImperialCollegeLondon / porescale</a> · Repository data as of 4 December 2026.</p>
 <p>Activity shows default-branch commits per week from 2026-09-14 through 2026-12-04 (UTC), including the current partial week.</p></footer>
 </main>
 <script>
 (() => {
-  const demos = Array.from(document.querySelectorAll('.demo img'));
-  const toggle = document.querySelector('#motion-toggle');
-  const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let playing = false;
-  const posters = demos.map(image => image.getAttribute('src'));
-  function setMotion(enabled) {
-    playing = enabled;
-    demos.forEach((image, index) => {
-      image.src = enabled ? image.dataset.animation : posters[index];
-    });
-    toggle.textContent = enabled ? 'Stop demos' : 'Play demos';
-  }
-  toggle.hidden = false;
-  setMotion(!motionPreference.matches);
-  toggle.addEventListener('click', () => setMotion(!playing));
-  motionPreference.addEventListener('change', event => setMotion(!event.matches));
-
   const search = document.querySelector('#search');
   const task = document.querySelector('#task');
   const type = document.querySelector('#type');
@@ -258,15 +232,28 @@ SOFTWARE.
     }
   }
   window.addEventListener('hashchange', openBookmark);
-  document.querySelectorAll('.demo h2 a').forEach(link => {
-    link.addEventListener('click', event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      search.value = '';
-      controls.forEach(control => { control.selectedIndex = 0; });
-      if (link.hash === location.hash) openBookmark();
-    });
-  });
   openBookmark();
+})();
+</script>
+<script>
+(() => {
+  const button = document.getElementById('gallery-motion');
+  const images = [...document.querySelectorAll('.gallery img')];
+  const posters = images.map(image => image.getAttribute('src'));
+  const preference = matchMedia('(prefers-reduced-motion: reduce)');
+  let playing;
+  function play(enabled) {
+    playing = enabled;
+    images.forEach((image, index) => { image.src = enabled ? image.dataset.animation : posters[index]; });
+    const label = enabled ? 'Stop animations' : 'Play animations';
+    button.setAttribute('aria-label', label);
+    button.title = label;
+    button.querySelector('path').setAttribute('d', enabled ? 'M3 2h4v12H3z M9 2h4v12H9z' : 'M4 2v12l9-6z');
+  }
+  play(!preference.matches);
+  button.hidden = false;
+  button.addEventListener('click', () => play(!playing));
+  preference.addEventListener('change', event => play(!event.matches));
 })();
 </script>
 </body></html>
