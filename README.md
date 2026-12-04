@@ -10,7 +10,7 @@
 
 The [Pore-Scale Modelling and Imaging Group at Imperial College London](https://www.imperial.ac.uk/earth-science/research/research-groups/pore-scale-modelling/) develops software to study how fluids move through porous materials. Three-dimensional X-ray images reveal the geometry of individual pores and which fluids occupy them. The group's tools connect those observations with models of flow through rock.
 
-**[Find software by research task](#software-by-research-task)** · **[Clone, build and test](#clone-build-and-test)**
+**[Team website](https://imperialcollegelondon.github.io/porescale/)** · **[Find software by research task](#software-by-research-task)** · **[Clone, build and test](#clone-build-and-test)**
 
 ### Built in the open
 
