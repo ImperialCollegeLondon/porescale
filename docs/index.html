@@ -46,6 +46,7 @@ header nav a:first-child{margin-right:auto;color:var(--fg);font-weight:600}
 .gallery a:focus-visible{outline-offset:-3px}
 .gallery button{position:absolute;top:3px;right:3px;display:grid;place-items:center;width:27px;height:27px;background:var(--control);color:var(--muted);border:0;border-radius:4px;cursor:pointer}
 .gallery button:hover{background:var(--control-hover);color:var(--fg)}.gallery button svg{width:13px;height:13px;fill:currentColor}
+@media(max-width:700px){.gallery figure{display:grid;grid-row:span 2;grid-template-rows:subgrid}.gallery figcaption{align-content:center}.gallery button{top:auto;bottom:3px}}
 .pin-group h3{font-size:15px;line-height:1.45;font-weight:600;margin:10px 0 8px}
 .pin-group + .pin-group{margin-top:20px}.pin time{font-weight:600;color:var(--fg)}
 @media(max-width:640px){header nav{padding:10px 16px}header nav a:first-child{flex-basis:100%}}
@@ -79,16 +80,16 @@ SOFTWARE.
 <main id="content"><div class="intro">
 <div class="gallery" role="group" aria-label="Research images">
   <figure>
-    <figcaption>Experiments</figcaption>
-    <a href="https://github.com/ImperialCollegeLondon/pnextract"><img src="assets/demos/pnextract.png" data-animation="assets/demos/pnextract.gif" width="600" height="400" alt="Segmented rock and the pore network extracted by pnextract"></a>
+    <figcaption>Experimental Data Processing</figcaption>
+    <a href="https://github.com/ImperialCollegeLondon/PoreCurvature"><img src="assets/demos/porecurvature.png" width="600" height="400" alt="PoreCurvature figure showing the fluid interface in a rock sample, its mean curvature and the curvature distribution"></a>
   </figure>
   <figure>
     <figcaption>Simulation</figcaption>
     <a href="https://github.com/ImperialCollegeLondon/pnflow"><img src="assets/demos/pnflow.png" data-animation="assets/demos/pnflow.gif" width="600" height="400" alt="Water saturation in a pnflow simulation of a pore network"></a>
   </figure>
   <figure>
-    <figcaption>AI</figcaption>
-    <a href="https://github.com/ImperialCollegeLondon/GGIECN"><img src="assets/demos/ggiecn.png" data-animation="assets/demos/ggiecn.gif" width="600" height="400" alt="A micro-CT slice, its gradients and the phases segmented by GGIECN"></a>
+    <figcaption>Artificial Intelligence</figcaption>
+    <a href="https://github.com/ImperialCollegeLondon/SAMamba-3D" title="SAMamba3D · Rui Zhang and colleagues"><img src="assets/demos/samamba3d.png" data-animation="assets/demos/samamba3d.gif" width="600" height="400" alt="Raw micro-CT volume and SAMamba3D's three-dimensional segmentation of oil, brine and rock"></a>
   </figure>
   <button id="gallery-motion" type="button" aria-label="Play animations" title="Play animations" hidden>
     <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2v12l9-6z"/></svg>
@@ -238,7 +239,7 @@ SOFTWARE.
 <script>
 (() => {
   const button = document.getElementById('gallery-motion');
-  const images = [...document.querySelectorAll('.gallery img')];
+  const images = [...document.querySelectorAll('.gallery img[data-animation]')];
   const posters = images.map(image => image.getAttribute('src'));
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
   let playing;

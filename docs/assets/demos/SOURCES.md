@@ -1,0 +1,5 @@
+# Research images
+
+- **Experimental Data Processing.** The [PoreCurvature figure](https://github.com/ImperialCollegeLondon/porescale/blob/334a40314c7582296c16728929d380d1d94d5578/readme_resources/PoreCurvature.jpg) is resized to fit the gallery. It shows fluid interfaces in rock, a map of mean curvature and the curvature distribution.
+- **Simulation.** The water-saturation sequence samples frames from the group's [original pnflow animation](https://github.com/ImperialCollegeLondon/porescale/blob/fa84a2d3498f18d112a72c1502155a3349ee57cb/readme_resources/pnflow.gif). The colour scale and original playback duration are preserved.
+- **Artificial Intelligence.** The raw-volume and segmentation panels were cropped from the [SAMamba3D graphical abstract](https://github.com/ImperialCollegeLondon/SAMamba-3D/blob/ff92f22d93d579b3be8e7db7e3e2d31ab5fbc2ea/assets/graph_abstract.png) and labelled for display. The project is by Rui Zhang, Xianzhi Song, Linqi Zhu, Branko Bijeljic, Gensheng Li and Martin J. Blunt. [Study](https://doi.org/10.46690/ager.2026.08.03) · [Project license](SAMamba-3D-LICENSE.txt).

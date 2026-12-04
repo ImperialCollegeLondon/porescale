@@ -1,9 +1,9 @@
 <table>
-  <thead><tr><th scope="col" width="33%">Experiments</th><th scope="col" width="33%">Simulation</th><th scope="col" width="33%">AI</th></tr></thead>
+  <thead><tr><th scope="col" width="33%">Experimental Data Processing</th><th scope="col" width="33%">Simulation</th><th scope="col" width="33%">Artificial Intelligence</th></tr></thead>
   <tbody><tr>
-    <td><a href="https://github.com/ImperialCollegeLondon/pnextract"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/pnextract.png"><img src="docs/assets/demos/pnextract.gif" width="320" alt="Segmented rock and the pore network extracted by pnextract"></picture></a></td>
+    <td><a href="https://github.com/ImperialCollegeLondon/PoreCurvature"><img src="docs/assets/demos/porecurvature.png" width="320" alt="PoreCurvature figure showing the fluid interface in a rock sample, its mean curvature and the curvature distribution"></a></td>
     <td><a href="https://github.com/ImperialCollegeLondon/pnflow"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/pnflow.png"><img src="docs/assets/demos/pnflow.gif" width="320" alt="Water saturation in a pnflow simulation of a pore network"></picture></a></td>
-    <td><a href="https://github.com/ImperialCollegeLondon/GGIECN"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/ggiecn.png"><img src="docs/assets/demos/ggiecn.gif" width="320" alt="A micro-CT slice, its gradients and the phases segmented by GGIECN"></picture></a></td>
+    <td><a href="https://github.com/ImperialCollegeLondon/SAMamba-3D" title="SAMamba3D · Rui Zhang and colleagues"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/demos/samamba3d.png"><img src="docs/assets/demos/samamba3d.gif" width="320" alt="Raw micro-CT volume and SAMamba3D's three-dimensional segmentation of oil, brine and rock"></picture></a></td>
   </tr></tbody>
 </table>
 
