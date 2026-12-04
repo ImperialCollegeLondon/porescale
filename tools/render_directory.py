@@ -176,7 +176,7 @@ def html_regions(data):
         tasks.append(option(c["name"], c["name"], fragments))
     languages = sorted({p["language"] for p in public})
     return {
-        "recent": "\n".join(pin(projects[k],"recent") for k in data["recent"]),
+        "recent": "\n".join(pin(project, "recent") for project in public[:2]),
         "common": "\n".join(pin(projects[k],"common") for k in data["common"]),
         "public-list": "\n".join(row(p,aliases[p["category"]]) for p in public),
         "pending-list": "\n".join(row(p,aliases[p["category"]]) for p in pending),
@@ -244,7 +244,7 @@ def validate(data):
             raise ValueError(f"{slug}: expected 12 non-negative weekly commit counts")
         if p.get("revision") and not re.fullmatch(r"[0-9a-f]{40}",p["revision"]):
             raise ValueError(f"{slug}: expected a full source commit SHA")
-    pins = data["recent"] + data["common"]
+    pins = data["common"]
     if len(set(pins)) != len(pins) or not set(pins) <= seen:
         raise ValueError("Pinned projects must be distinct catalog entries")
 

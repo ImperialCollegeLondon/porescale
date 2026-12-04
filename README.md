@@ -43,6 +43,7 @@ This directory brings together software developed under the supervision of [Prof
 <!-- directory:project-catalog -->
 ### Simulation
 
+- **[PoreDNS](https://github.com/ImperialCollegeLondon/PoreDNS)** — Linqi Zhu’s GPU solver uses the volume-of-fluid (VOF) method to simulate two-phase flow in pore spaces with CuPy and CUDA.
 - **[pnflow](https://github.com/ImperialCollegeLondon/pnflow)** — Simulate fluid displacement through a network of pores and throats. [Animation](readme_resources/pnflow.gif)
 - **[Porefoam1f](https://github.com/ImperialCollegeLondon/poreFoam-singlePhase)** — Solve single-phase flow directly on a 3D image of the pore space with OpenFOAM. [Figure](readme_resources/Porefoam1f.png)
 - **[Porefoam2f](https://github.com/ImperialCollegeLondon/porefoam)** — Resolve two-phase flow in a 3D pore image using the finite volume method (FVM) in OpenFOAM. [Figure](readme_resources/Porefoam2f.jpg)
