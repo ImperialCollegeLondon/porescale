@@ -1,0 +1,946 @@
+{
+  "asOf": "2026-12-04",
+  "categories": [
+    {
+      "name": "Simulation",
+      "anchor": "simulation",
+      "aliases": [
+        "modelling",
+        "modeling"
+      ]
+    },
+    {
+      "name": "Artificial Intelligence",
+      "anchor": "artificial-intelligence",
+      "aliases": [
+        "AI",
+        "machine learning"
+      ]
+    },
+    {
+      "name": "Experimental Data Processing",
+      "anchor": "experimental-data-processing",
+      "aliases": [
+        "experimental data analysis",
+        "CT data processing",
+        "experimental image analysis"
+      ]
+    }
+  ],
+  "recent": [
+    "OstRipening",
+    "three-phase-flow-co2"
+  ],
+  "common": [
+    "pnflow",
+    "porefoam",
+    "pnextract",
+    "SAMamba-3D"
+  ],
+  "projects": [
+    {
+      "slug": "pnflow",
+      "name": "pnflow",
+      "category": "Simulation",
+      "description": "Simulate fluid displacement through a network of pores and throats.",
+      "figure": {
+        "label": "Animation",
+        "url": "readme_resources/pnflow.gif"
+      },
+      "language": "C++",
+      "method": "Pore network modelling (PNM)",
+      "stats": {
+        "type": "source",
+        "pushed": "2025-07-09T12:43:19Z",
+        "stars": 56,
+        "forks": 17,
+        "issues": 3,
+        "pullRequests": 4,
+        "branch": "master",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "d3c65a6f9e4a87b5c790aac730c6e5a66410ffcc",
+      "archived": false,
+      "license": {
+        "label": "MIT (repository root)",
+        "url": "https://github.com/ImperialCollegeLondon/pnflow/blob/d3c65a6f9e4a87b5c790aac730c6e5a66410ffcc/LICENSE",
+        "scope": "repository-license-file",
+        "note": "The repository root declares MIT. Its PNM module separately describes zlib-style terms; see the module notice for component scope.",
+        "noticeUrl": "https://github.com/ImperialCollegeLondon/pnflow/blob/d3c65a6f9e4a87b5c790aac730c6e5a66410ffcc/src/pnm/README.md#L59-L63"
+      },
+      "resources": {
+        "input": "The four pore-network .dat files from pnextract, plus a text file specifying fluids, wettability and displacement cycles.",
+        "output": "Tables of capillary pressure and relative permeability versus water saturation (.out or .csv, depending on output settings).",
+        "docs": {
+          "label": "pnflow user guide (PDF)",
+          "url": "https://github.com/ImperialCollegeLondon/pnflow/blob/master/doc/pnflow_guide.pdf"
+        },
+        "example": {
+          "label": "Berea sandstone network and CT image",
+          "url": "https://figshare.com/articles/dataset/Berea_Sandstone/1153794"
+        },
+        "citation": {
+          "label": "Valvatne & Blunt (2004)",
+          "url": "https://doi.org/10.1029/2003WR002627"
+        }
+      },
+      "languageSource": "https://github.com/ImperialCollegeLondon/pnflow/blob/d3c65a6f9e4a87b5c790aac730c6e5a66410ffcc/src/pnm/pnflow/pnflow.cpp#L17-L28"
+    },
+    {
+      "slug": "poreFoam-singlePhase",
+      "name": "Porefoam1f",
+      "category": "Simulation",
+      "description": "Solve single-phase flow directly on a 3D image of the pore space with OpenFOAM.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/Porefoam1f.png"
+      },
+      "language": "C++",
+      "stats": {
+        "type": "source",
+        "pushed": "2025-10-08T14:14:01Z",
+        "stars": 24,
+        "forks": 16,
+        "issues": 2,
+        "pullRequests": 1,
+        "branch": "master",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "a6801fbf50246601bc1f2870b56c2bf539c6e4b2",
+      "archived": false,
+      "license": {
+        "label": "GPL-3.0-or-later (solver source)",
+        "url": "https://github.com/ImperialCollegeLondon/poreFoam-singlePhase/blob/a6801fbf50246601bc1f2870b56c2bf539c6e4b2/src/porefoam1f/icoNSFoam/icoNSFoam.C#L4-L17",
+        "scope": "source-file",
+        "note": "The principal solver source carries a GPL version 3 or later notice; this is not a repository-wide license declaration."
+      },
+      "languageSource": "https://github.com/ImperialCollegeLondon/poreFoam-singlePhase/blob/a6801fbf50246601bc1f2870b56c2bf539c6e4b2/src/porefoam1f/icoNSFoam/icoNSFoam.C#L172"
+    },
+    {
+      "slug": "porefoam",
+      "name": "Porefoam2f",
+      "category": "Simulation",
+      "description": "Resolve two-phase flow in a 3D pore image using the finite volume method (FVM) in OpenFOAM.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/Porefoam2f.jpg"
+      },
+      "language": "C++",
+      "method": "Finite-volume direct numerical simulation (DNS)",
+      "stats": {
+        "type": "source",
+        "pushed": "2023-12-01T16:27:22Z",
+        "stars": 33,
+        "forks": 10,
+        "issues": 1,
+        "pullRequests": 0,
+        "branch": "master",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "searchAliases": [
+        "two phase",
+        "direct numerical simulation",
+        "FVM",
+        "DNS"
+      ],
+      "revision": "bce1ff40d6d69bfcbe569da09959b97df0ea12fc",
+      "archived": false,
+      "license": {
+        "label": "GPLv3 (two-phase solver module)",
+        "url": "https://github.com/ImperialCollegeLondon/porefoam/blob/bce1ff40d6d69bfcbe569da09959b97df0ea12fc/src/porefoam2f/README.md#L70-L72",
+        "scope": "module",
+        "note": "The porefoam2f README states GPLv3 for the module. The repository also bundles components with other terms."
+      },
+      "developmentStatus": {
+        "label": "Experimental solver",
+        "url": "https://github.com/ImperialCollegeLondon/porefoam/blob/bce1ff40d6d69bfcbe569da09959b97df0ea12fc/src/porefoam2f/README.md"
+      },
+      "resources": {
+        "input": "A segmented 3D pore image with a MetaImage (.mhd) header and raw voxel data.",
+        "output": "OpenFOAM time directories containing pressure, velocity and phase-fraction fields.",
+        "docs": {
+          "label": "Two-phase simulation guide",
+          "url": "https://github.com/ImperialCollegeLondon/porefoam/blob/master/doc/porefoam_twoPhaseFow.md"
+        },
+        "example": {
+          "label": "Voxel-cylinder test case",
+          "url": "https://github.com/ImperialCollegeLondon/porefoam/blob/master/src/porefoam2f/test2f/voxcylinder.sh"
+        },
+        "citation": {
+          "label": "Shams et al. (2018)",
+          "url": "https://doi.org/10.1016/j.jcp.2017.12.027"
+        }
+      },
+      "languageSource": "https://github.com/ImperialCollegeLondon/porefoam/blob/bce1ff40d6d69bfcbe569da09959b97df0ea12fc/src/porefoam2f/interFaceFoam/iInterFoam.C#L21-L67"
+    },
+    {
+      "slug": "OstRipening",
+      "name": "OstRipening",
+      "category": "Simulation",
+      "description": "Model Ostwald ripening in a pore network.",
+      "figure": {
+        "label": "Animation",
+        "url": "readme_resources/OstRipening.gif"
+      },
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2026-10-14T22:09:52Z",
+        "stars": 4,
+        "forks": 3,
+        "issues": 1,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "6263ef0c147e52091cb334391ddf79c7cea620bc",
+      "archived": false,
+      "license": {
+        "label": "MIT",
+        "url": "https://github.com/ImperialCollegeLondon/OstRipening/blob/6263ef0c147e52091cb334391ddf79c7cea620bc/README.md#L59-L60",
+        "scope": "repository-readme",
+        "note": "The repository README declares the MIT License. No root license file was found in the default-branch tree."
+      }
+    },
+    {
+      "slug": "Pore-Network-Modeling-of-Polymer-Flows",
+      "name": "Pore-Network-Modeling-of-Polymer-Flows",
+      "category": "Simulation",
+      "description": "Model non-Newtonian polymer flow in a pore network.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/Polymer.jpg"
+      },
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2026-02-10T14:17:03Z",
+        "stars": 6,
+        "forks": 1,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "6c1c12f3f514ea1ae0f62363fbfd13d8cd4623e6",
+      "archived": false,
+      "license": {
+        "label": "Repository license unconfirmed",
+        "url": "https://github.com/ImperialCollegeLondon/Pore-Network-Modeling-of-Polymer-Flows/tree/6c1c12f3f514ea1ae0f62363fbfd13d8cd4623e6",
+        "scope": "not-verified",
+        "note": "A repository-wide reuse license was not identified in the default-branch file tree and project README."
+      }
+    },
+    {
+      "slug": "FFTHM",
+      "name": "FFTHM",
+      "category": "Simulation",
+      "description": "Model relative permeability, trapping and hysteresis at reservoir scale with OPM Flow.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/FFTHM.png"
+      },
+      "language": "C++",
+      "stats": {
+        "type": "source",
+        "pushed": "2026-03-08T11:59:50Z",
+        "stars": 0,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "e3542324b5cae691517d9da4c1831d565bcaf3ab",
+      "archived": false,
+      "license": {
+        "label": "MIT",
+        "url": "https://github.com/ImperialCollegeLondon/FFTHM/blob/e3542324b5cae691517d9da4c1831d565bcaf3ab/LICENSE",
+        "scope": "repository-license-file"
+      },
+      "languageSource": "https://github.com/ImperialCollegeLondon/FFTHM/blob/e3542324b5cae691517d9da4c1831d565bcaf3ab/Source%20Files.zip"
+    },
+    {
+      "slug": "Analytical-1D-solutions-for-three-phase-flow",
+      "name": "Analytical-1D-solutions-for-three-phase-flow",
+      "category": "Simulation",
+      "description": "Predict gas–oil–water saturation paths with one-dimensional Riemann solutions and compare them with finite-volume simulations.",
+      "figure": {
+        "label": "Figure",
+        "url": "https://raw.githubusercontent.com/ImperialCollegeLondon/Analytical-1D-solutions-for-three-phase-flow/main/weakly_water_wet/02_analytical_ternary_path.png"
+      },
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2026-05-12T09:38:15Z",
+        "stars": 1,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "b91ef28cc7f71dc7e9dc44952d8b54282bce0f58",
+      "archived": false,
+      "license": {
+        "label": "Apache-2.0",
+        "url": "https://github.com/ImperialCollegeLondon/Analytical-1D-solutions-for-three-phase-flow/blob/b91ef28cc7f71dc7e9dc44952d8b54282bce0f58/LICENSE",
+        "scope": "repository-license-file"
+      }
+    },
+    {
+      "slug": "three-phase-flow-co2",
+      "name": "three-phase-flow-co2",
+      "category": "Simulation",
+      "description": "Study immiscible and near-miscible CO₂–oil–water displacement with analytical waves, finite differences and ECLIPSE 100 inputs.",
+      "credit": "Developed by Oranan Ariyarit under the guidance of Professor Martin J. Blunt.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/three-phase-flow-co2.jpg"
+      },
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2026-10-10T00:01:54Z",
+        "stars": 0,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          5,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "8f18a28d14ea1861f9c99246d8bbf6fc16f81593",
+      "archived": false,
+      "license": {
+        "label": "Repository license unconfirmed",
+        "url": "https://github.com/ImperialCollegeLondon/three-phase-flow-co2/tree/8f18a28d14ea1861f9c99246d8bbf6fc16f81593",
+        "scope": "not-verified",
+        "note": "A repository-wide reuse license was not identified in the default-branch file tree and project README. The README specifies a valid ECLIPSE 100 license to run the third-party simulator."
+      }
+    },
+    {
+      "slug": "GGIECN",
+      "name": "GGIECN",
+      "category": "Artificial Intelligence",
+      "description": "Segment pore-scale images using a trained neural network and grayscale gradients.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/GGIECN.png"
+      },
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2024-09-09T16:49:10Z",
+        "stars": 1,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "e84197e08ba8083f8584c48892dab89daea743ca",
+      "archived": false,
+      "release": {
+        "label": "GGIECN",
+        "url": "https://github.com/ImperialCollegeLondon/GGIECN/releases/tag/GGIECN"
+      },
+      "license": {
+        "label": "MIT",
+        "url": "https://github.com/ImperialCollegeLondon/GGIECN/blob/e84197e08ba8083f8584c48892dab89daea743ca/LICENSE",
+        "scope": "repository-license-file"
+      }
+    },
+    {
+      "slug": "SAMamba-3D",
+      "name": "SAMamba-3D",
+      "category": "Artificial Intelligence",
+      "description": "Segment oil, brine and rock in 3D micro-CT images using SAMamba3D.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/SAMamba-3D.png"
+      },
+      "language": "Python",
+      "method": "Three-phase image segmentation",
+      "stats": {
+        "type": "source",
+        "pushed": "2026-07-21T10:55:45Z",
+        "stars": 9,
+        "forks": 2,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "searchAliases": [
+        "Rui Zhang",
+        "deep learning"
+      ],
+      "revision": "ff92f22d93d579b3be8e7db7e3e2d31ab5fbc2ea",
+      "archived": false,
+      "license": {
+        "label": "Apache-2.0",
+        "url": "https://github.com/ImperialCollegeLondon/SAMamba-3D/blob/ff92f22d93d579b3be8e7db7e3e2d31ab5fbc2ea/LICENSE",
+        "scope": "repository-license-file",
+        "note": "The root license is Apache-2.0. The README points to separate terms for Segment Anything checkpoints and datasets."
+      },
+      "resources": {
+        "input": "A 3D grayscale micro-CT volume in NumPy (.npy) or TIFF (.tif) format.",
+        "output": "A voxel-wise phase-label volume (.npy) with optional 2D comparisons and 3D renderings.",
+        "docs": {
+          "label": "Inference setup and checkpoints",
+          "url": "https://github.com/ImperialCollegeLondon/SAMamba-3D#-quick-start-5-minutes"
+        },
+        "example": {
+          "label": "Bentheimer sandstone scans used in the study",
+          "url": "https://digitalporousmedia.org/published-datasets/drp.project.published.DRP-471"
+        },
+        "citation": {
+          "label": "Zhang et al. (2026)",
+          "url": "https://doi.org/10.46690/ager.2026.08.03"
+        }
+      }
+    },
+    {
+      "slug": "IPWGAN",
+      "name": "IPWGAN",
+      "category": "Artificial Intelligence",
+      "description": "Generate heterogeneous pore structures with a Wasserstein generative adversarial network.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/IPWGAN.jpg"
+      },
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2024-06-05T09:17:12Z",
+        "stars": 8,
+        "forks": 2,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "484a8d16ff33cff63ef544a666ff38db9025165f",
+      "archived": false,
+      "license": {
+        "label": "Repository license unconfirmed",
+        "url": "https://github.com/ImperialCollegeLondon/IPWGAN/tree/484a8d16ff33cff63ef544a666ff38db9025165f",
+        "scope": "not-verified",
+        "note": "A repository-wide reuse license was not identified in the default-branch file tree and project README. WGANFPNX.py contains a separate Meta copyright notice that refers to a license file."
+      }
+    },
+    {
+      "slug": "DDIM",
+      "name": "DDIM",
+      "category": "Artificial Intelligence",
+      "description": "Generate three-dimensional multiphase images with a diffusion model.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/DDIM.png"
+      },
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2024-07-29T13:51:34Z",
+        "stars": 3,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "d6d6df5c7dfa731013843b5d94ac6dd67cf50806",
+      "archived": false,
+      "license": {
+        "label": "Repository license unconfirmed",
+        "url": "https://github.com/ImperialCollegeLondon/DDIM/tree/d6d6df5c7dfa731013843b5d94ac6dd67cf50806",
+        "scope": "not-verified",
+        "note": "A repository-wide reuse license was not identified in the default-branch file tree and project README."
+      }
+    },
+    {
+      "slug": "pnextract",
+      "name": "pnextract",
+      "category": "Experimental Data Processing",
+      "description": "Extract pores, throats and their connections from a segmented micro-CT image.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/pnextract.png"
+      },
+      "language": "C++",
+      "method": "Pore network extraction",
+      "stats": {
+        "type": "source",
+        "pushed": "2025-06-29T21:40:38Z",
+        "stars": 73,
+        "forks": 29,
+        "issues": 4,
+        "pullRequests": 0,
+        "branch": "master",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "searchAliases": [
+        "CT data processing",
+        "network extraction"
+      ],
+      "revision": "419005dad0b5986d4e91e558c2d8c442d203b7d6",
+      "archived": false,
+      "license": {
+        "label": "Licensing note (PNM module)",
+        "url": "https://github.com/ImperialCollegeLondon/pnextract/blob/419005dad0b5986d4e91e558c2d8c442d203b7d6/src/pnm/README.md#L51-L58",
+        "scope": "module-note",
+        "note": "The PNM README describes a zlib-style license and includes a TODO to supply license information. A repository-wide license was not verified."
+      },
+      "resources": {
+        "input": "A segmented 3D micro-CT image, for example a binary voxel volume (.raw or .raw.gz) with a MetaImage header (.mhd).",
+        "output": "Four text files describing pores and throats (_node1.dat, _node2.dat, _link1.dat and _link2.dat).",
+        "docs": {
+          "label": "pnextract user guide (PDF)",
+          "url": "https://github.com/ImperialCollegeLondon/pnextract/blob/master/doc/pnextract_guide.pdf"
+        },
+        "example": {
+          "label": "Berea sandstone CT image and reference network",
+          "url": "https://figshare.com/articles/dataset/Berea_Sandstone/1153794"
+        },
+        "citation": {
+          "label": "Dong & Blunt (2009)",
+          "url": "https://doi.org/10.1103/PhysRevE.80.036307"
+        }
+      }
+    },
+    {
+      "slug": "poreOccupancyAnalysis",
+      "name": "PoreXtractor",
+      "category": "Experimental Data Processing",
+      "description": "Measure which fluids occupy the pores and throats in 3D micro-CT images.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/poreXtractor.jpeg"
+      },
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2025-01-22T11:42:56Z",
+        "stars": 7,
+        "forks": 5,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "266b72052f29cbb2eee9df598abf0941bc1ea505",
+      "archived": false,
+      "license": {
+        "label": "MIT",
+        "url": "https://github.com/ImperialCollegeLondon/poreOccupancyAnalysis/blob/266b72052f29cbb2eee9df598abf0941bc1ea505/LICENSE",
+        "scope": "repository-license-file"
+      }
+    },
+    {
+      "slug": "ContactAngle",
+      "name": "ContactAngle",
+      "category": "Experimental Data Processing",
+      "description": "Measure contact angle, interfacial curvature and surface roughness in 3D images.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/ContactAngle.png"
+      },
+      "language": "C++",
+      "stats": {
+        "type": "fork",
+        "pushed": "2025-01-21T20:08:19Z",
+        "stars": 12,
+        "forks": 6,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "master",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "3bfc5cb3fd13202b75ae6acd8890b037e81dd7d1",
+      "archived": false,
+      "license": {
+        "label": "MIT",
+        "url": "https://github.com/ImperialCollegeLondon/ContactAngle/blob/3bfc5cb3fd13202b75ae6acd8890b037e81dd7d1/LICENSE",
+        "scope": "repository-license-file",
+        "note": "The root license is MIT. Bundled libraries have their own notices."
+      },
+      "languageSource": "https://github.com/ImperialCollegeLondon/ContactAngle/blob/3bfc5cb3fd13202b75ae6acd8890b037e81dd7d1/src/ContAngle/calcContactAngleUnifKc/calcContactAngleUnifKc.C#L34"
+    },
+    {
+      "slug": "PoreCurvature",
+      "name": "PoreCurvature",
+      "category": "Experimental Data Processing",
+      "description": "Estimate fluid–fluid interfacial curvature from a segmented 3D image or an extracted interface mesh.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/PoreCurvature.jpg"
+      },
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2026-08-13T03:21:59Z",
+        "stars": 1,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "6662b17d10d3cdd1e450637cbc6fafabe318ca87",
+      "archived": false,
+      "license": {
+        "label": "Repository license unconfirmed",
+        "url": "https://github.com/ImperialCollegeLondon/PoreCurvature/tree/6662b17d10d3cdd1e450637cbc6fafabe318ca87",
+        "scope": "not-verified",
+        "note": "A repository-wide reuse license was not identified in the default-branch file tree and project README."
+      }
+    },
+    {
+      "slug": "ReactiveTransportAnalyser",
+      "name": "ReactiveTransportAnalyser",
+      "category": "Experimental Data Processing",
+      "description": "Align simulated flow fields with time-series images to analyse pore exposure and changes in mineral distribution.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/ReactiveTransportAnalyser.png"
+      },
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2026-06-02T12:55:52Z",
+        "stars": 2,
+        "forks": 2,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "c6bdaa5f4adb7bd7511d4b19790dd0e07b91b51e",
+      "archived": false,
+      "release": {
+        "label": "v1.0",
+        "url": "https://github.com/ImperialCollegeLondon/ReactiveTransportAnalyser/releases/tag/v1.0"
+      },
+      "license": {
+        "label": "MIT",
+        "url": "https://github.com/ImperialCollegeLondon/ReactiveTransportAnalyser/blob/c6bdaa5f4adb7bd7511d4b19790dd0e07b91b51e/LICENSE",
+        "scope": "repository-license-file"
+      }
+    },
+    {
+      "slug": "relPermCorrection",
+      "name": "relPermCorrection",
+      "category": "Experimental Data Processing",
+      "description": "Correct steady-state relative permeability measurements for nonuniform saturation along the flow direction.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/relPermCorrection.jpg"
+      },
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2025-12-03T21:20:03Z",
+        "stars": 3,
+        "forks": 4,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "3e8a5132c063060c285d87084e165c5bf5fc2afa",
+      "archived": false,
+      "license": {
+        "label": "MIT",
+        "url": "https://github.com/ImperialCollegeLondon/relPermCorrection/blob/3e8a5132c063060c285d87084e165c5bf5fc2afa/LICENSE",
+        "scope": "repository-license-file"
+      }
+    },
+    {
+      "slug": "TangentPcFit",
+      "name": "TangentPcFit",
+      "category": "Experimental Data Processing",
+      "description": "Fit a capillary pressure model to experimental data across wettability conditions.",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/TangentPcFit.png"
+      },
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2025-12-21T00:12:06Z",
+        "stars": 1,
+        "forks": 1,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "revision": "aeb7c8df73661dc9a7d5a70349e7cca66774791c",
+      "archived": false,
+      "license": {
+        "label": "Repository license unconfirmed",
+        "url": "https://github.com/ImperialCollegeLondon/TangentPcFit/tree/aeb7c8df73661dc9a7d5a70349e7cca66774791c",
+        "scope": "not-verified",
+        "note": "A repository-wide reuse license was not identified in the default-branch file tree and project README."
+      }
+    },
+    {
+      "slug": "APSIA",
+      "name": "APSIA",
+      "category": "Experimental Data Processing",
+      "description": "Process pore-scale images and calculate measurements in Avizo.",
+      "status": "pending",
+      "figure": {
+        "label": "Figure",
+        "url": "readme_resources/APSIA.svg"
+      }
+    }
+  ]
+}
