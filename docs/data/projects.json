@@ -1180,6 +1180,52 @@
       }
     },
     {
+      "slug": "Multiphase-Reactive-Transport-Segmentation",
+      "name": "Multiphase reactive transport segmentation (V8-closed)",
+      "category": "Experimental Data Processing",
+      "description": "Segment rock, CO₂ and brine in time-lapse micro-CT images of Ketton limestone and track pore formation by dissolution.",
+      "searchAliases": [
+        "microCT",
+        "multiphase reactive transport",
+        "V8-closed",
+        "CO2",
+        "brine",
+        "dissolution"
+      ],
+      "language": "Python",
+      "stats": {
+        "type": "source",
+        "pushed": "2026-12-21T18:55:56Z",
+        "stars": 0,
+        "forks": 0,
+        "issues": 0,
+        "pullRequests": 0,
+        "branch": "main",
+        "weeklyCommits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9
+        ]
+      },
+      "revision": "1cb9924b353a3abd5f5136e321c346374d4f52b2",
+      "archived": false,
+      "license": {
+        "label": "Repository license unconfirmed",
+        "url": "https://github.com/ImperialCollegeLondon/Multiphase-Reactive-Transport-Segmentation/tree/1cb9924b353a3abd5f5136e321c346374d4f52b2",
+        "scope": "not-verified",
+        "note": "A repository-wide reuse license was not identified in the default-branch file tree and project README."
+      }
+    },
+    {
       "slug": "geometricContactAngle",
       "name": "geometricContactAngle",
       "language": "Python",
