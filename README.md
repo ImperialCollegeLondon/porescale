@@ -76,6 +76,7 @@ This directory brings together software from the Imperial pore-scale group and i
 
 ### Experimental Data Processing
 
+- **[Multiphase reactive transport segmentation (V8-closed)](https://github.com/ImperialCollegeLondon/Multiphase-Reactive-Transport-Segmentation)** — Segment rock, CO₂ and brine in time-lapse micro-CT images of Ketton limestone and track pore formation by dissolution.
 - **[geometricContactAngle](https://github.com/ImperialCollegeLondon/geometricContactAngle)** — Measure local contact angles along three-phase contact lines and interpolate their spatial distribution in segmented 3D images. [Paper](https://doi.org/10.1038/s41598-026-43688-1)
 - **[Supervoxel segmentation](https://github.com/ImperialCollegeLondon/Supervoxel-segmentation-for-multiphase-X-ray-images)** — Segment rock and fluid phases in 3D X-ray images by grouping neighbouring voxels into supervoxels. [Paper](https://doi.org/10.46690/ager.2025.04.06)
 - **[pnextract](https://github.com/ImperialCollegeLondon/pnextract)** — Extract pores, throats and their connections from a segmented micro-CT image. [Figure](readme_resources/pnextract.png)
